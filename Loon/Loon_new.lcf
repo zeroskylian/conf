@@ -97,14 +97,14 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list, polic
 https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr, policy=DIRECT, tag=Apple ID, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AppStore.lsr, policy=DIRECT, tag=App Store, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_a498ae373471a17f.list, policy=DIRECT, tag=Apple, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list, policy=DIRECT, tag=Apple, enabled=true
 
 # > Git
 https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882.list, policy=香港节点, tag=GitHub, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_85af98d40e4931ac.list, policy=香港节点, tag=GitLab, enabled=true
 
 # > 微软服务
-https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_1b5e5d0c149532e6.list, policy=DIRECT, tag=Microsoft, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list, policy=DIRECT, tag=Microsoft, enabled=true
 
 # > 游戏平台
 https://magicrule.pages.dev/data/_shared/artifacts/SteamCN_rules_f86755549ad8ec69.list, policy=DIRECT, tag=SteamCN, enabled=true
@@ -121,7 +121,7 @@ https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_rules_0b5a777a5d47
 https://magicrule.pages.dev/data/_shared/artifacts/Yandex_rules_196e74794dbd8979.list, policy=美国节点, tag=Yandex.list, enabled=true
 
 # > 谷歌服务
-https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_d3d30c067b3f5002.list, policy=美国节点, tag=Google, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list, policy=美国节点, tag=Google, enabled=true
 
 # > 手动列表
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list, policy=日本节点, tag=日本列表, enabled=true
@@ -138,9 +138,9 @@ https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e1874
 https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_08a293c0eb1a33b7.list, policy=香港节点, tag=Telegram, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Facebook_rules_d466caed63d7550c.list, policy=美国节点, tag=Facebook, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Instagram_rules_7a25b214a1a8549b.list, policy=美国节点, tag=Instagram, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_f3bd3eb7f4910286.list, policy=狮城节点, tag=Netflix, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list, policy=狮城节点, tag=Netflix, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list, policy=香港节点, tag=Youtube, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2299e55ecd61818f.list, policy=香港节点, tag=Disney, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2b565301c4989fb0.list, policy=香港节点, tag=Disney, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/WeChat_rules_5a1a50742ab40ca3.list, policy=DIRECT, tag=WeChat, enabled=true
 
 # > 游戏平台
