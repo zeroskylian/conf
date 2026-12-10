@@ -395,7 +395,7 @@ rule-providers:
     <<: *RuleProviders
     format: yaml
     path: "./rules/clash/WeChat.yaml"
-    url: https://magicrule.pages.dev/data/_shared/artifacts/WeChat_classical_b33d1fc8be9d6b0b.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Clash/WeChat/WeChat.yaml
   Direct:
     <<: *RuleProviders
     path: "./rules/clash/Direct.list"
