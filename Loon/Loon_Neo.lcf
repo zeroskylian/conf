@@ -97,19 +97,19 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list, polic
 https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr, policy=DIRECT, tag=Apple ID, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AppStore.lsr, policy=DIRECT, tag=App Store, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list, policy=DIRECT, tag=Apple, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Apple.list, policy=DIRECT, tag=Apple, enabled=true
 
 # > Git
-https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882.list, policy=香港节点, tag=GitHub, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_85af98d40e4931ac.list, policy=香港节点, tag=GitLab, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
 
 # > 微软服务
-https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list, policy=DIRECT, tag=Microsoft, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Microsoft.list, policy=DIRECT, tag=Microsoft, enabled=true
 
 # > 游戏平台
-https://magicrule.pages.dev/data/_shared/artifacts/SteamCN_rules_f86755549ad8ec69.list, policy=DIRECT, tag=SteamCN, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/GameDownload_rules_99528f2898a794ff.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Steam_rules_b6c1b99150c9ec4a.list, policy=香港节点, tag=Steam, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/SteamCN.list, policy=DIRECT, tag=SteamCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GameDownload.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Steam.list, policy=香港节点, tag=Steam, enabled=true
 
 
 # > AI
@@ -117,11 +117,11 @@ https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=家宽节点, tag=AI, enabled=tru
 https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
 
 # > 其他
-https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_rules_0b5a777a5d47686a.list, policy=香港节点, tag=Cloudflare.list, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Yandex_rules_196e74794dbd8979.list, policy=美国节点, tag=Yandex.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Cloudflare.list, policy=香港节点, tag=Cloudflare.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
 
 # > 谷歌服务
-https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list, policy=美国节点, tag=Google, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Google.list, policy=美国节点, tag=Google, enabled=true
 
 # > 手动列表
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list, policy=日本节点, tag=日本列表, enabled=true
@@ -129,30 +129,30 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list, policy=�
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, policy=香港节点, tag=手动添加, enabled=true
 
 # > 其他
-https://magicrule.pages.dev/data/_shared/artifacts/PikPak_rules_37b9ee8972d6d782.list, policy=香港节点, tag=PikPak.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
 https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=日本节点, tag=TikTok, enabled=true
 
 
 # > 社交平台
-https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list, policy=美国节点, tag=Twitter, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_4acef626d1aec7ca.list, policy=香港节点, tag=Telegram, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Facebook_rules_d466caed63d7550c.list, policy=美国节点, tag=Facebook, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Instagram_rules_7a25b214a1a8549b.list, policy=美国节点, tag=Instagram, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list, policy=狮城节点, tag=Netflix, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list, policy=香港节点, tag=Youtube, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2b565301c4989fb0.list, policy=香港节点, tag=Disney, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/WeChat_rules_5a1a50742ab40ca3.list, policy=DIRECT, tag=WeChat, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Telegram.list, policy=香港节点, tag=Telegram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Facebook.list, policy=美国节点, tag=Facebook, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Instagram.list, policy=美国节点, tag=Instagram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Netflix.list, policy=狮城节点, tag=Netflix, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Disney.list, policy=香港节点, tag=Disney, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/WeChat.list, policy=DIRECT, tag=WeChat, enabled=true
 
 # > 游戏平台
-https://magicrule.pages.dev/data/_shared/artifacts/Epic_rules_b5bdc37880fb14aa.list, policy=DIRECT, tag=Epic, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Sony_rules_05d68cdf255bf9e6.list, policy=香港节点, tag=Sony, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Nintendo_rules_4260b65ffee631f7.list, policy=香港节点, tag=Nintendo, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Epic.list, policy=DIRECT, tag=Epic, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Sony.list, policy=香港节点, tag=Sony, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Nintendo.list, policy=香港节点, tag=Nintendo, enabled=true
 
 # > 其他
-https://magicrule.pages.dev/data/_shared/artifacts/Pixiv_rules_406723a1876977eb.list, policy=香港节点, tag=Pixiv, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Imgur_rules_c4485e6f07a720a5.list, policy=美国节点, tag=Imgur, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Reddit_rules_983861b08fa5afe8.list, policy=香港节点, tag=Reddit, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Discord_rules_cab38c2c0b331080.list, policy=香港节点, tag=Discord, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Pixiv.list, policy=香港节点, tag=Pixiv, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Imgur.list, policy=美国节点, tag=Imgur, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Reddit.list, policy=香港节点, tag=Reddit, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Discord.list, policy=香港节点, tag=Discord, enabled=true
 
 # > 手动列表
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list, policy=香港节点, tag=Comics, enabled=true

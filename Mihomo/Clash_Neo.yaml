@@ -393,7 +393,7 @@ rule-providers:
   LAN:
     <<: *YamlRuleProviders
     path: "./rules/new/Lan.yaml"
-    url: https://magicrule.pages.dev/data/_shared/artifacts/Lan_classical_24817c9e646b9514.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/Lan.yaml
   DirectManual:
     <<: *RuleProviders
     path: "./rules/new/DirectManual.list"
@@ -401,7 +401,7 @@ rule-providers:
   WeChat:
     <<: *YamlRuleProviders
     path: "./rules/new/WeChat.yaml"
-    url: https://magicrule.pages.dev/data/_shared/artifacts/WeChat_classical_b33d1fc8be9d6b0b.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/WeChat.yaml
   Direct:
     <<: *RuleProviders
     path: "./rules/new/Direct.list"
@@ -441,11 +441,11 @@ rule-providers:
   GameDownload:
     <<: *YamlRuleProviders
     path: ./rules/new/GameDownload.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/GameDownload_classical_323bbd133b5a7f3d.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/GameDownload.yaml
   SteamCN:
     <<: *YamlRuleProviders
     path: ./rules/new/SteamCN.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/SteamCN_classical_f12eaf58b7866555.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/SteamCN.yaml
   Steam:
     <<: *RuleProviders
     path: ./rules/new/Steam.list
@@ -489,11 +489,11 @@ rule-providers:
   Tiktok:
     <<: *YamlRuleProviders
     path: ./rules/new/Tiktok.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/TikTok_classical_c510421d706b99d3.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/TikTok.yaml
   Bing:
     <<: *YamlRuleProviders
     path: ./rules/new/Bing.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/Bing_classical_882bef9c77b77af5.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/Bing.yaml
   Github:
     <<: *RuleProviders
     path: ./rules/new/Github.list
@@ -501,7 +501,7 @@ rule-providers:
   GitLab:
     <<: *YamlRuleProviders
     path: ./rules/new/GitLab.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/GitLab_classical_9c36f4c59060f246.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/GitLab.yaml
   Manual:
     <<: *RuleProviders
     path: ./rules/new/Manual.list
@@ -513,19 +513,19 @@ rule-providers:
   Pikpak:
     <<: *YamlRuleProviders
     path: ./rules/new/Pikpak.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/PikPak_classical_5bc55f33e826c928.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/PikPak.yaml
   Microsoft:
     <<: *YamlRuleProviders
     path: ./rules/new/Microsoft.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_classical_e67099aa280f921f.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/Microsoft.yaml
   Discord:
     <<: *YamlRuleProviders
     path: ./rules/new/Discord.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/Discord_classical_6d212a56316192c6.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/Discord.yaml
   Yandex:
     <<: *YamlRuleProviders
     path: ./rules/new/Yandex.yaml
-    url: https://magicrule.pages.dev/data/_shared/artifacts/Yandex_classical_48a647853736a36d.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/Yandex.yaml
   JPList:
     <<: *RuleProviders
     path: ./rules/new/JP.list
