@@ -135,7 +135,7 @@ https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=日本节点, tag=TikTok, ena
 
 # > 社交平台
 https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list, policy=美国节点, tag=Twitter, enabled=true
-https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_08a293c0eb1a33b7.list, policy=香港节点, tag=Telegram, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_4acef626d1aec7ca.list, policy=香港节点, tag=Telegram, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Facebook_rules_d466caed63d7550c.list, policy=美国节点, tag=Facebook, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Instagram_rules_7a25b214a1a8549b.list, policy=美国节点, tag=Instagram, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list, policy=狮城节点, tag=Netflix, enabled=true

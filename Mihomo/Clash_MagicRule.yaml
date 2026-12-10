@@ -393,7 +393,7 @@ rule-providers:
   LAN:
     <<: *YamlRuleProviders
     path: "./rules/new/Lan.yaml"
-    url: https://magicrule.pages.dev/data/_shared/artifacts/Lan_classical_c34e1546d84707e3.yaml
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Lan_classical_24817c9e646b9514.yaml
   DirectManual:
     <<: *RuleProviders
     path: "./rules/new/DirectManual.list"
