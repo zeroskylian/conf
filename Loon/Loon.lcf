@@ -100,12 +100,12 @@ https://kelee.one/Tool/Loon/Lsr/AppStore.lsr, policy=DIRECT, tag=App Store, enab
 https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list, policy=DIRECT, tag=Apple, enabled=true
 
 # > 微软服务
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list, policy=DIRECT, tag=Microsoft, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/OneDrive/OneDrive.list, policy=DIRECT, tag=OneDrive, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list, policy=DIRECT, tag=Microsoft, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/OneDrive/OneDrive.list, policy=DIRECT, tag=OneDrive, enabled=true
 
 # > 游戏平台
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list, policy=DIRECT, tag=SteamCN, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list, policy=DIRECT, tag=SteamCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list, policy=香港节点, tag=Steam, enabled=true
 
 # > AI
@@ -113,15 +113,15 @@ https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=家宽节点, tag=AI, enabled=tru
 https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
 
 # > Git
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GitHub/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GitLab/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
 
 # > 其他
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list, policy=香港节点, tag=Cloudflare.list, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Yandex/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list, policy=香港节点, tag=Cloudflare.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Yandex/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
 
 # > 谷歌服务
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Google/Google.list, policy=美国节点, tag=Google, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Google/Google.list, policy=美国节点, tag=Google, enabled=true
 
 # > 手动列表
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list, policy=日本节点, tag=日本列表, enabled=true
@@ -129,23 +129,23 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list, policy=�
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, policy=香港节点, tag=手动添加, enabled=true
 
 # > 其他
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PikPak/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/PikPak/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
 https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=日本节点, tag=TikTok, enabled=true
 
 # > 社交平台
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Telegram/Telegram.list, policy=香港节点, tag=Telegram, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Facebook/Facebook.list, policy=美国节点, tag=Facebook, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Instagram/Instagram.list, policy=美国节点, tag=Instagram, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Netflix/Netflix.list, policy=狮城节点, tag=Netflix, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YouTube/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Disney/Disney.list, policy=香港节点, tag=Disney, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WeChat/WeChat.list, policy=DIRECT, tag=WeChat, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Telegram/Telegram.list, policy=香港节点, tag=Telegram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Facebook/Facebook.list, policy=美国节点, tag=Facebook, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Instagram/Instagram.list, policy=美国节点, tag=Instagram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list, policy=狮城节点, tag=Netflix, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list, policy=香港节点, tag=Disney, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/WeChat/WeChat.list, policy=DIRECT, tag=WeChat, enabled=true
 
 # > 游戏平台
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Epic/Epic.list, policy=DIRECT, tag=Epic, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Sony/Sony.list, policy=香港节点, tag=Sony, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Nintendo/Nintendo.list, policy=香港节点, tag=Nintendo, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Epic/Epic.list, policy=DIRECT, tag=Epic, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Sony/Sony.list, policy=香港节点, tag=Sony, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Nintendo/Nintendo.list, policy=香港节点, tag=Nintendo, enabled=true
 
 # > 其他
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list, policy=香港节点, tag=Pixiv, enabled=true
