@@ -1,0 +1,618 @@
+# Egern 远程配置
+# 分流以 Loon/Loon.lcf 为基准，策略组来自三份 Loon 配置。
+
+ipv6: false
+http_port: 7222
+socks_port: 7221
+allow_external_connections: false
+close_connections_on_policy_change: false
+geoip_db_url: https://geodata.kelee.one/Country-Masaiki.mmdb
+asn_db_url: https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb
+proxy_latency_test_url: http://www.gstatic.com/generate_204
+direct_latency_test_url: http://connectivitycheck.platform.hicloud.com/generate_204
+bypass_tunnel_proxy:
+  - 192.168.0.0/16
+  - 10.0.0.0/8
+  - 172.16.0.0/12
+  - localhost
+  - '*.local'
+  - e.crashlynatics.com
+vif_excluded_routes:
+  - 10.0.0.0/8
+  - 100.64.0.0/10
+  - 127.0.0.0/8
+  - 169.254.0.0/16
+  - 172.16.0.0/12
+  - 192.0.0.0/24
+  - 192.0.2.0/24
+  - 192.88.99.0/24
+  - 192.168.0.0/16
+  - 198.51.100.0/24
+  - 203.0.113.0/24
+  - 224.0.0.0/4
+  - 255.255.255.255/32
+
+dns:
+  bootstrap:
+    - system
+
+policy_groups:
+  # 将下方的 urls: [] 改为订阅 URL 列表，每行一个 Egern 兼容订阅。
+  - external:
+      name: 节点订阅
+      type: select
+      urls: []
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/airport.png
+
+  # 手动策略组
+  - select:
+      name: 香港节点
+      policies:
+        - 香港时延优选
+        - 香港故障转移
+        - 香港手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+  - select:
+      name: 美国节点
+      policies:
+        - 美国时延优选
+        - 美国故障转移
+        - 美国手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+  - select:
+      name: 家宽节点
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(家宽|home|宽带|broadband))'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/airport.png
+  - select:
+      name: 台湾节点
+      policies:
+        - 台湾时延优选
+        - 台湾故障转移
+        - 台湾手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+  - select:
+      name: 日本节点
+      policies:
+        - 日本时延优选
+        - 日本故障转移
+        - 日本手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+  - select:
+      name: 韩国节点
+      policies:
+        - 韩国时延优选
+        - 韩国故障转移
+        - 韩国手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+  - select:
+      name: 狮城节点
+      policies:
+        - 狮城时延优选
+        - 狮城故障转移
+        - 狮城手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+  - select:
+      name: 全球节点
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(.))(?!.*(群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|(\b(USE|USED|TOTAL|EXPIRE|EMAIL|Panel)\b|(\d{4}-\d{2}-\d{2}|\dG)))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+  - select:
+      name: 其他节点
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '^(?=.*.)(?!.*(?i:(群|公告|更新|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|Traffic:|🇭🇰|港|Hong|HK|🇨🇳|台|Tai|TW|🇺🇸|美|States|US|🇯🇵|日|Japan|JP|🇸🇬|新|Singapore|SG|🇰🇷|韩|韩国|Korea|KR|\b(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel)\b|\d{4}-\d{2}-\d{2}|\dG))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Speedtest.png
+  - select:
+      name: 游戏节点
+      policies:
+        - DIRECT
+        - 香港节点
+        - 台湾节点
+        - 日本节点
+        - 韩国节点
+        - 狮城节点
+        - 美国节点
+        - 全球节点
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/GAME.png
+  - select:
+      name: EMBY
+      policies:
+        - DIRECT
+        - EMBY节点
+        - 香港节点
+        - 台湾节点
+        - 日本节点
+        - 韩国节点
+        - 狮城节点
+        - 美国节点
+        - 全球节点
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Emby.png
+  - select:
+      name: 兜底分流
+      policies:
+        - DIRECT
+        - 香港节点
+        - 台湾节点
+        - 日本节点
+        - 韩国节点
+        - 狮城节点
+        - 美国节点
+        - 全球节点
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
+
+  # 时延优选
+  - auto_test:
+      name: 香港时延优选
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      tolerance: 50
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Hongkong(2).png
+  - auto_test:
+      name: 台湾时延优选
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      tolerance: 50
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/taiwan(2).png
+  - auto_test:
+      name: 日本时延优选
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      tolerance: 50
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Japan(1).png
+  - auto_test:
+      name: 韩国时延优选
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      tolerance: 50
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Korea(1).png
+  - auto_test:
+      name: 狮城时延优选
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      tolerance: 50
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/singapore(1).png
+  - auto_test:
+      name: 美国时延优选
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      tolerance: 50
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/US(1).png
+
+  # 故障转移
+  - fallback:
+      name: 香港故障转移
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      timeout: 2
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png
+  - fallback:
+      name: 台湾故障转移
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      timeout: 2
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png
+  - fallback:
+      name: 日本故障转移
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      timeout: 2
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png
+  - fallback:
+      name: 韩国故障转移
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      timeout: 2
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png
+  - fallback:
+      name: 狮城故障转移
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      timeout: 2
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png
+  - fallback:
+      name: 美国故障转移
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 60
+      timeout: 2
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
+
+  # 地区和 Emby 手动选点
+  - select:
+      name: 香港手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+  - select:
+      name: 美国手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+  - select:
+      name: 台湾手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+  - select:
+      name: 日本手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+  - select:
+      name: 韩国手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+  - select:
+      name: 狮城手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+  - select:
+      name: EMBY节点
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(emby))'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Emby.png
+
+rules:
+  - protocol:
+      match: stun
+      policy: REJECT
+
+  # 基础分流
+  - rule_set:
+      name: LAN
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Lan.list
+      policy: DIRECT
+
+  # 手动列表
+  - rule_set:
+      name: 手动拒绝
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Reject.list
+      policy: REJECT
+  - rule_set:
+      name: 直连
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list
+      policy: DIRECT
+
+  # 苹果服务
+  - rule_set:
+      name: Apple Push Notification Service
+      match: https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr
+      policy: DIRECT
+  - rule_set:
+      name: Apple ID
+      match: https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr
+      policy: DIRECT
+  - rule_set:
+      name: App Store
+      match: https://kelee.one/Tool/Loon/Lsr/AppStore.lsr
+      policy: DIRECT
+  - rule_set:
+      name: Apple
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Apple/Apple.list
+      policy: DIRECT
+
+  # 微软服务
+  - rule_set:
+      name: Microsoft
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list
+      policy: DIRECT
+  - rule_set:
+      name: OneDrive
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/OneDrive/OneDrive.list
+      policy: DIRECT
+
+  # 游戏平台
+  - rule_set:
+      name: SteamCN
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list
+      policy: DIRECT
+  - rule_set:
+      name: GameDownloadCN
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list
+      policy: DIRECT
+  - rule_set:
+      name: Steam
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list
+      policy: 香港节点
+
+  # AI
+  - rule_set:
+      name: AI
+      match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
+      policy: 家宽节点
+  - rule_set:
+      name: Meta.list
+      match: https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list
+      policy: 美国节点
+
+  # Git
+  - rule_set:
+      name: GitHub
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list
+      policy: 香港节点
+  - rule_set:
+      name: GitLab
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list
+      policy: 香港节点
+
+  # 其他
+  - rule_set:
+      name: Cloudflare.list
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list
+      policy: 香港节点
+  - rule_set:
+      name: Yandex.list
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Yandex/Yandex.list
+      policy: 美国节点
+
+  # 谷歌服务
+  - rule_set:
+      name: Google
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Google/Google.list
+      policy: 美国节点
+
+  # 手动列表
+  - rule_set:
+      name: 日本列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list
+      policy: 日本节点
+  - rule_set:
+      name: 美国列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list
+      policy: 美国节点
+  - rule_set:
+      name: 手动添加
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list
+      policy: 香港节点
+
+  # 其他
+  - rule_set:
+      name: PikPak.list
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/PikPak/PikPak.list
+      policy: 香港节点
+  - rule_set:
+      name: TikTok
+      match: https://kelee.one/Tool/Loon/Lsr/TikTok.lsr
+      policy: 日本节点
+
+  # 社交平台
+  - rule_set:
+      name: Twitter
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list
+      policy: 美国节点
+  - rule_set:
+      name: Telegram
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Telegram/Telegram.list
+      policy: 香港节点
+  - rule_set:
+      name: Facebook
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Facebook/Facebook.list
+      policy: 美国节点
+  - rule_set:
+      name: Instagram
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Instagram/Instagram.list
+      policy: 美国节点
+  - rule_set:
+      name: Netflix
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list
+      policy: 狮城节点
+  - rule_set:
+      name: Youtube
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list
+      policy: 香港节点
+  - rule_set:
+      name: Disney
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list
+      policy: 香港节点
+  - rule_set:
+      name: WeChat
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/WeChat/WeChat.list
+      policy: DIRECT
+
+  # 游戏平台
+  - rule_set:
+      name: Epic
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Epic/Epic.list
+      policy: DIRECT
+  - rule_set:
+      name: Sony
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Sony/Sony.list
+      policy: 香港节点
+  - rule_set:
+      name: Nintendo
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Nintendo/Nintendo.list
+      policy: 香港节点
+
+  # 其他
+  - rule_set:
+      name: Pixiv
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list
+      policy: 香港节点
+  - rule_set:
+      name: Imgur
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Imgur/Imgur.list
+      policy: 美国节点
+  - rule_set:
+      name: Reddit
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Reddit/Reddit.list
+      policy: 香港节点
+  - rule_set:
+      name: Discord
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Discord/Discord.list
+      policy: 香港节点
+
+  # 手动列表
+  - rule_set:
+      name: Comics
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list
+      policy: 香港节点
+
+  # 用 Egern 的远程规则集接入 EMBY 策略组。
+  - rule_set:
+      name: Emby
+      match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/Emby.yaml
+      policy: EMBY
+
+  # 广告拦截
+  - rule_set:
+      name: PornAds
+      match: https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list
+      policy: REJECT
+      disabled: true
+
+  # 基础分流
+  - rule_set:
+      name: 中国大陆域名
+      match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/ChinaDomain.yaml
+      policy: DIRECT
+  - geoip:
+      match: CN
+      policy: DIRECT
+  - default:
+      policy: 兜底分流
+
+# 使用以下模块的 HTTPS 重写功能时，在 Egern 中生成并信任 MITM 证书。
+mitm:
+  enabled: true
+
+modules:
+  # 订阅解析由 Egern 处理。这里保留服务工具和应用插件。
+  - url: https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx
+  - url: https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Egern.yaml
+    name: "Sub-Store"
+  - url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.beta.egern.yaml
+  - url: https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.surge.sgmodule
+    name: "BoxJs"
+  - url: https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx
+  - url: https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin
+    enabled: false
+  - url: https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin
+    enabled: false
+  - url: https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin
+    enabled: false
+  - url: https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin
+    enabled: false
+  - url: https://rucu6.pages.dev/Plugins/zhihu.lpx
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partF/FanQieNovel.lpx
+  - url: https://yfamilys.com/plugin/fanqienovel.plugin
+  - url: https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module
+  - url: https://raw.githubusercontent.com/zeroskylian/conf/main/Loon/Plugins/%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.plugin
+  - url: https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/weibo.plugin
+  - url: https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx
+
+  - url: https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx
+
+  - url: https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx
+
+  - url: https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx
+    enabled: false
+  - url: https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx
+    enabled: false
+  - url: https://kelee.one/Tool/Loon/Lpx/YoudaoTrans_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx
+    enabled: false
+  - url: https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx
+    enabled: false
+  - url: https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx
+    enabled: false
+  - url: https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/ColorfulClouds_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx
+    enabled: false
+  - url: https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx
+  - url: https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx
+
+  - url: https://raw.githubusercontent.com/fangkuia/XPTV/main/X/xptv.plugin
+    enabled: false
+  - url: https://raw.githubusercontent.com/Yswag/for-own-use/main/loon-plugin/cmsAdblock.plugin
+    enabled: false
