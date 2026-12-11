@@ -89,14 +89,14 @@ FINAL,兜底分流
 [Remote Rule]
 
 # > 基础分流
-https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/BM/Lan.list, policy=DIRECT, tag=LAN, enabled=true
 
 # > 手动列表
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Reject.list, policy=REJECT, tag=手动拒绝, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list, policy=DIRECT, tag=直连, enabled=true
 
 # > 苹果服务
-https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/BM/Apple_APNs.list, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr, policy=DIRECT, tag=Apple ID, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AppStore.lsr, policy=DIRECT, tag=App Store, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Apple.list, policy=DIRECT, tag=Apple, enabled=true
@@ -132,7 +132,7 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, polic
 
 # > 其他
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
-https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=日本节点, tag=TikTok, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/BM/TikTok.list, policy=日本节点, tag=TikTok, enabled=true
 
 
 # > 社交平台
