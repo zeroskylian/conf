@@ -153,8 +153,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      tolerance: 50
+      interval: 600
+      tolerance: 100
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Hongkong(2).png
   - auto_test:
@@ -163,8 +163,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      tolerance: 50
+      interval: 600
+      tolerance: 100
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/taiwan(2).png
   - auto_test:
@@ -173,8 +173,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      tolerance: 50
+      interval: 600
+      tolerance: 100
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Japan(1).png
   - auto_test:
@@ -183,8 +183,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      tolerance: 50
+      interval: 600
+      tolerance: 100
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Korea(1).png
   - auto_test:
@@ -193,8 +193,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      tolerance: 50
+      interval: 600
+      tolerance: 100
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/singapore(1).png
   - auto_test:
@@ -203,8 +203,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      tolerance: 50
+      interval: 600
+      tolerance: 100
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/US(1).png
 
@@ -215,8 +215,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      timeout: 2
+      interval: 600
+      timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png
   - fallback:
       name: 台湾故障转移
@@ -224,8 +224,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      timeout: 2
+      interval: 600
+      timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png
   - fallback:
       name: 日本故障转移
@@ -233,8 +233,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      timeout: 2
+      interval: 600
+      timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png
   - fallback:
       name: 韩国故障转移
@@ -242,8 +242,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      timeout: 2
+      interval: 600
+      timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png
   - fallback:
       name: 狮城故障转移
@@ -251,8 +251,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      timeout: 2
+      interval: 600
+      timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png
   - fallback:
       name: 美国故障转移
@@ -260,8 +260,8 @@ policy_groups:
         - 节点订阅
       flatten: true
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 60
-      timeout: 2
+      interval: 600
+      timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
 
   # 地区和 Emby 手动选点
