@@ -146,6 +146,50 @@ policy_groups:
         - 全球节点
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
 
+  # 地区手动选点
+  - select:
+      name: 香港手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+  - select:
+      name: 美国手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+  - select:
+      name: 台湾手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+  - select:
+      name: 日本手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+  - select:
+      name: 韩国手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+  - select:
+      name: 狮城手动选择
+      policies:
+        - 节点订阅
+      flatten: true
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+
   # 时延优选
   - auto_test:
       name: 香港时延优选
@@ -264,49 +308,7 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
 
-  # 地区和 Emby 手动选点
-  - select:
-      name: 香港手动选择
-      policies:
-        - 节点订阅
-      flatten: true
-      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-  - select:
-      name: 美国手动选择
-      policies:
-        - 节点订阅
-      flatten: true
-      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-  - select:
-      name: 台湾手动选择
-      policies:
-        - 节点订阅
-      flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-  - select:
-      name: 日本手动选择
-      policies:
-        - 节点订阅
-      flatten: true
-      filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
-  - select:
-      name: 韩国手动选择
-      policies:
-        - 节点订阅
-      flatten: true
-      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
-  - select:
-      name: 狮城手动选择
-      policies:
-        - 节点订阅
-      flatten: true
-      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+  # Emby 手动选点
   - select:
       name: EMBY节点
       policies:
