@@ -90,26 +90,19 @@ policy_groups:
         - 美国手动选择
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
   - select:
-      name: 家宽节点
-      policies:
-        - All
-      flatten: true
-      filter: "(?i)^(?=.*(家宽|home|宽带|broadband))"
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/airport.png
-  - select:
-      name: 台湾节点
-      policies:
-        - 台湾时延优选
-        - 台湾故障转移
-        - 台湾手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-  - select:
       name: 日本节点
       policies:
         - 日本时延优选
         - 日本故障转移
         - 日本手动选择
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+  - select:
+      name: 狮城节点
+      policies:
+        - 狮城时延优选
+        - 狮城故障转移
+        - 狮城手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
   - select:
       name: 韩国节点
       policies:
@@ -118,12 +111,19 @@ policy_groups:
         - 韩国手动选择
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
   - select:
-      name: 狮城节点
+      name: 台湾节点
       policies:
-        - 狮城时延优选
-        - 狮城故障转移
-        - 狮城手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+        - 台湾时延优选
+        - 台湾故障转移
+        - 台湾手动选择
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+  - select:
+      name: 家宽节点
+      policies:
+        - All
+      flatten: true
+      filter: "(?i)^(?=.*(家宽|home|宽带|broadband))"
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/airport.png
   - select:
       name: 全球节点
       policies:
@@ -143,11 +143,11 @@ policy_groups:
       policies:
         - DIRECT
         - 香港节点
-        - 台湾节点
-        - 日本节点
-        - 韩国节点
-        - 狮城节点
         - 美国节点
+        - 日本节点
+        - 狮城节点
+        - 韩国节点
+        - 台湾节点
         - 全球节点
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/GAME.png
   - select:
@@ -156,11 +156,11 @@ policy_groups:
         - DIRECT
         - EMBY节点
         - 香港节点
-        - 台湾节点
-        - 日本节点
-        - 韩国节点
-        - 狮城节点
         - 美国节点
+        - 日本节点
+        - 狮城节点
+        - 韩国节点
+        - 台湾节点
         - 全球节点
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Emby.png
   - select:
@@ -168,11 +168,11 @@ policy_groups:
       policies:
         - DIRECT
         - 香港节点
-        - 台湾节点
-        - 日本节点
-        - 韩国节点
-        - 狮城节点
         - 美国节点
+        - 日本节点
+        - 狮城节点
+        - 韩国节点
+        - 台湾节点
         - 全球节点
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
 
@@ -192,19 +192,19 @@ policy_groups:
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
   - select:
-      name: 台湾手动选择
-      policies:
-        - All
-      flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-  - select:
       name: 日本手动选择
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+  - select:
+      name: 狮城手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
   - select:
       name: 韩国手动选择
       policies:
@@ -213,12 +213,12 @@ policy_groups:
       filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
   - select:
-      name: 狮城手动选择
+      name: 台湾手动选择
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
 
   # 时延优选
   - auto_test:
@@ -233,16 +233,16 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Hongkong(2).png
   - auto_test:
-      name: 台湾时延优选
+      name: 美国时延优选
       hidden: true
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/taiwan(2).png
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/US(1).png
   - auto_test:
       name: 日本时延优选
       hidden: true
@@ -255,17 +255,6 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Japan(1).png
   - auto_test:
-      name: 韩国时延优选
-      hidden: true
-      policies:
-        - All
-      flatten: true
-      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 600
-      tolerance: 100
-      timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Korea(1).png
-  - auto_test:
       name: 狮城时延优选
       hidden: true
       policies:
@@ -277,16 +266,27 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/singapore(1).png
   - auto_test:
-      name: 美国时延优选
+      name: 韩国时延优选
       hidden: true
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/US(1).png
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Korea(1).png
+  - auto_test:
+      name: 台湾时延优选
+      hidden: true
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 600
+      tolerance: 100
+      timeout: 5
+      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/taiwan(2).png
 
   # 故障转移
   - fallback:
@@ -300,15 +300,15 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png
   - fallback:
-      name: 台湾故障转移
+      name: 美国故障转移
       hidden: true
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
   - fallback:
       name: 日本故障转移
       hidden: true
@@ -320,16 +320,6 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png
   - fallback:
-      name: 韩国故障转移
-      hidden: true
-      policies:
-        - All
-      flatten: true
-      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      interval: 600
-      timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png
-  - fallback:
       name: 狮城故障转移
       hidden: true
       policies:
@@ -340,15 +330,25 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png
   - fallback:
-      name: 美国故障转移
+      name: 韩国故障转移
       hidden: true
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png
+  - fallback:
+      name: 台湾故障转移
+      hidden: true
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      interval: 600
+      timeout: 5
+      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png
 
   # Emby 手动选点
   - select:
