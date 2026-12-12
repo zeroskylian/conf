@@ -81,63 +81,63 @@ policy_groups:
         - 香港时延优选
         - 香港故障转移
         - 香港手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/HongKong.png
   - select:
       name: 美国节点
       policies:
         - 美国时延优选
         - 美国故障转移
         - 美国手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/UnitedStates.png
   - select:
       name: 日本节点
       policies:
         - 日本时延优选
         - 日本故障转移
         - 日本手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Japan.png
   - select:
       name: 狮城节点
       policies:
         - 狮城时延优选
         - 狮城故障转移
         - 狮城手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Singapore.png
   - select:
       name: 韩国节点
       policies:
         - 韩国时延优选
         - 韩国故障转移
         - 韩国手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Korea.png
   - select:
       name: 台湾节点
       policies:
         - 台湾时延优选
         - 台湾故障转移
         - 台湾手动选择
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
   - select:
       name: 家宽节点
       policies:
         - All
       flatten: true
       filter: "(?i)^(?=.*(家宽|home|宽带|broadband))"
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/airport.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
   - select:
       name: 全球节点
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(.))(?!.*(群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|(\b(USE|USED|TOTAL|EXPIRE|EMAIL|Panel)\b|(\d{4}-\d{2}-\d{2}|\dG)))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
   - select:
       name: 其他节点
       policies:
         - All
       flatten: true
       filter: '^(?=.*.)(?!.*(?i:(群|公告|更新|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|Traffic:|🇭🇰|港|Hong|HK|🇨🇳|台|Tai|TW|🇺🇸|美|States|US|🇯🇵|日|Japan|JP|🇸🇬|新|Singapore|SG|🇰🇷|韩|韩国|Korea|KR|\b(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel)\b|\d{4}-\d{2}-\d{2}|\dG))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Speedtest.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
   - select:
       name: 游戏节点
       policies:
@@ -149,7 +149,7 @@ policy_groups:
         - 韩国节点
         - 台湾节点
         - 全球节点
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/GAME.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
   - select:
       name: EMBY
       policies:
@@ -162,7 +162,7 @@ policy_groups:
         - 韩国节点
         - 台湾节点
         - 全球节点
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Emby.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
   - select:
       name: 兜底分流
       policies:
@@ -174,7 +174,7 @@ policy_groups:
         - 韩国节点
         - 台湾节点
         - 全球节点
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
 
   # 地区手动选点
   - select:
@@ -183,42 +183,42 @@ policy_groups:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/HongKong.png
   - select:
       name: 美国手动选择
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/UnitedStates.png
   - select:
       name: 日本手动选择
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Japan.png
   - select:
       name: 狮城手动选择
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Singapore.png
   - select:
       name: 韩国手动选择
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Korea.png
   - select:
       name: 台湾手动选择
       policies:
         - All
       flatten: true
       filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Taiwan.png
 
   # 时延优选
   - auto_test:
@@ -231,7 +231,7 @@ policy_groups:
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Hongkong(2).png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/HongKong.png
   - auto_test:
       name: 美国时延优选
       hidden: true
@@ -242,7 +242,7 @@ policy_groups:
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/US(1).png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/UnitedStates.png
   - auto_test:
       name: 日本时延优选
       hidden: true
@@ -253,7 +253,7 @@ policy_groups:
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Japan(1).png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Japan.png
   - auto_test:
       name: 狮城时延优选
       hidden: true
@@ -264,7 +264,7 @@ policy_groups:
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/singapore(1).png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Singapore.png
   - auto_test:
       name: 韩国时延优选
       hidden: true
@@ -275,7 +275,7 @@ policy_groups:
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Korea(1).png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Korea.png
   - auto_test:
       name: 台湾时延优选
       hidden: true
@@ -286,7 +286,7 @@ policy_groups:
       interval: 600
       tolerance: 100
       timeout: 5
-      icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/taiwan(2).png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Taiwan.png
 
   # 故障转移
   - fallback:
@@ -298,7 +298,7 @@ policy_groups:
       filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/HongKong.png
   - fallback:
       name: 美国故障转移
       hidden: true
@@ -308,7 +308,7 @@ policy_groups:
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/UnitedStates.png
   - fallback:
       name: 日本故障转移
       hidden: true
@@ -318,7 +318,7 @@ policy_groups:
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Japan.png
   - fallback:
       name: 狮城故障转移
       hidden: true
@@ -328,7 +328,7 @@ policy_groups:
       filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Singapore.png
   - fallback:
       name: 韩国故障转移
       hidden: true
@@ -338,7 +338,7 @@ policy_groups:
       filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Korea.png
   - fallback:
       name: 台湾故障转移
       hidden: true
@@ -348,7 +348,7 @@ policy_groups:
       filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
-      icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
 
   # Emby 手动选点
   - select:
@@ -357,7 +357,7 @@ policy_groups:
         - All
       flatten: true
       filter: "(?i)^(?=.*(emby))"
-      icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Emby.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
 
 rules:
   - protocol:

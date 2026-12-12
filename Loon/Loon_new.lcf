@@ -43,38 +43,38 @@ EMBY节点 = NameRegex, FilterKey = "^(?=.*((?i)emby))"
 
 [Proxy Group]
 # 手动策略组
-香港节点 = select,香港时延优选,香港故障转移,香港select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-美国节点 = select,美国时延优选,美国故障转移,美国select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-家宽节点 = select,家宽select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/airport.png
-台湾节点 = select,台湾时延优选,台湾故障转移,台湾select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-日本节点 = select,日本时延优选,日本故障转移,日本select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
-韩国节点 = select,韩国时延优选,韩国故障转移,韩国select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
-狮城节点 = select,狮城时延优选,狮城故障转移,狮城select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
-全球节点 = select,全球select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-其他节点 = select,其他select,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Speedtest.png
-游戏节点 = select,DIRECT,香港节点,台湾节点,日本节点,韩国节点,狮城节点,美国节点,全球节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/GAME.png
+香港节点 = select,香港时延优选,香港故障转移,香港select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/HongKong.png
+美国节点 = select,美国时延优选,美国故障转移,美国select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/UnitedStates.png
+家宽节点 = select,家宽select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+台湾节点 = select,台湾时延优选,台湾故障转移,台湾select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
+日本节点 = select,日本时延优选,日本故障转移,日本select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Japan.png
+韩国节点 = select,韩国时延优选,韩国故障转移,韩国select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Korea.png
+狮城节点 = select,狮城时延优选,狮城故障转移,狮城select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Singapore.png
+全球节点 = select,全球select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
+其他节点 = select,其他select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
+游戏节点 = select,DIRECT,香港节点,台湾节点,日本节点,韩国节点,狮城节点,美国节点,全球节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
 
-EMBY = select,DIRECT,EMBY节点,香港节点,台湾节点,日本节点,韩国节点,狮城节点,美国节点,全球节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Emby.png
+EMBY = select,DIRECT,EMBY节点,香港节点,台湾节点,日本节点,韩国节点,狮城节点,美国节点,全球节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
 
-兜底分流 = select,DIRECT,香港节点,台湾节点,日本节点,韩国节点,狮城节点,美国节点,全球节点,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/Final.png
+兜底分流 = select,DIRECT,香港节点,台湾节点,日本节点,韩国节点,狮城节点,美国节点,全球节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
 # --------------------------------
 
 # 时延优选
-香港时延优选 = url-test,香港select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Hongkong(2).png
-台湾时延优选 = url-test,台湾select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/taiwan(2).png
-日本时延优选 = url-test,日本select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Japan(1).png
-韩国时延优选 = url-test,韩国select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Korea(1).png
-狮城时延优选 = url-test,狮城select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/singapore(1).png
-美国时延优选 = url-test,美国select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/US(1).png
+香港时延优选 = url-test,香港select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/HongKong.png
+台湾时延优选 = url-test,台湾select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Taiwan.png
+日本时延优选 = url-test,日本select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Japan.png
+韩国时延优选 = url-test,韩国select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Korea.png
+狮城时延优选 = url-test,狮城select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Singapore.png
+美国时延优选 = url-test,美国select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/UnitedStates.png
 # --------------------------------
 
 # 故障转移
-香港故障转移 = fallback,香港select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png
-台湾故障转移 = fallback,台湾select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TW.png
-日本故障转移 = fallback,日本select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/JP.png
-韩国故障转移 = fallback,韩国select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/KR.png
-狮城故障转移 = fallback,狮城select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SG.png
-美国故障转移 = fallback,美国select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/US.png
+香港故障转移 = fallback,香港select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/HongKong.png
+台湾故障转移 = fallback,台湾select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
+日本故障转移 = fallback,日本select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Japan.png
+韩国故障转移 = fallback,韩国select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Korea.png
+狮城故障转移 = fallback,狮城select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Singapore.png
+美国故障转移 = fallback,美国select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/UnitedStates.png
 # --------------------------------
 
 [Rule]

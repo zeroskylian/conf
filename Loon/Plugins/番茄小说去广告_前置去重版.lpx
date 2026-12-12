@@ -1,7 +1,7 @@
 #!name=番茄小说去广告（前置去重版）
 #!desc=配合可莉广告过滤器、HTTPDNS拦截器、广告平台拦截器使用，三者需启用并排在本插件之前。基于本地提供版本去重；HTTPS 复写需开启 MITM 并信任证书。
 #!author=奶思、zqzess、可莉（原规则作者）
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/DragonRead.png
+#!icon=https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/DragonRead.png
 #!openUrl=https://apps.apple.com/app/id1468454200
 #!tag=去广告
 #!date=2026-11-14

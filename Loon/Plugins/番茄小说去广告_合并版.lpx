@@ -1,7 +1,7 @@
 #!name=番茄小说去广告（合并去重版）
 #!desc=合并三份番茄小说插件并去重，保留原有已启用的拦截规则。部分共享域名规则可能影响其他字节系应用；HTTPS 复写需要开启 MITM 并信任证书。
 #!author=奶思、zqzess、可莉（原规则作者）
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/DragonRead.png
+#!icon=https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/DragonRead.png
 #!openUrl=https://apps.apple.com/app/id1468454200
 #!tag=去广告
 #!date=2026-11-14
