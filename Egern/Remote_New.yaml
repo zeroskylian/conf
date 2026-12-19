@@ -140,7 +140,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG|🇭🇰|🇨🇳|🇹🇼|🇺🇸|🇯🇵|🇸🇬|🇰🇷|港|台|臺|美|日|新(?!西[兰蘭])|狮|獅|韩|韓|首[尔爾]|서울|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|东京|大阪|埼玉|Tai[ -]?Wan|States|American|Japan|Singapore|Korea|Seoul|(?:^|[^a-z])(?:Hong(?:[ -]?Kong)?|HK|Tai|TW|US(?:A)?|JP|SG|KR)(?![a-z]))).+$'
+      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG))(?!(?:(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))).*$).+$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
   - select:
       name: 游戏节点
@@ -186,14 +186,14 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/HongKong.png
   - select:
       name: 美国手动选择
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/UnitedStates.png
   - select:
       name: 日本手动选择
@@ -207,21 +207,21 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Singapore.png
   - select:
       name: 韩国手动选择
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Korea.png
   - select:
       name: 台湾手动选择
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Taiwan.png
 
   # 时延优选
@@ -231,7 +231,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
@@ -242,7 +242,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
@@ -264,7 +264,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
@@ -275,7 +275,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
@@ -286,7 +286,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       tolerance: 100
       timeout: 5
@@ -299,7 +299,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/HongKong.png
@@ -309,7 +309,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/UnitedStates.png
@@ -329,7 +329,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Singapore.png
@@ -339,7 +339,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Korea.png
@@ -349,7 +349,7 @@ policy_groups:
       policies:
         - All
       flatten: true
-      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      filter: '(?i)^(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       interval: 600
       timeout: 5
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
