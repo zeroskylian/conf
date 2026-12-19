@@ -1,0 +1,604 @@
+# Egern 远程配置
+# 分流以 Loon/Loon_Neo.lcf 为基准，策略组来自三份 Loon 配置。
+
+ipv6: false
+http_port: 7222
+socks_port: 7221
+allow_external_connections: false
+close_connections_on_policy_change: false
+geoip_db_url: https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-without-asn.mmdb
+asn_db_url: https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
+proxy_latency_test_url: http://www.gstatic.com/generate_204
+direct_latency_test_url: http://connectivitycheck.platform.hicloud.com/generate_204
+bypass_tunnel_proxy:
+  - 192.168.0.0/16
+  - 10.0.0.0/8
+  - 172.16.0.0/12
+  - localhost
+  - 127.0.0.0/8
+  - "*.local"
+  - e.crashlynatics.com
+vif_excluded_routes:
+  - 10.0.0.0/8
+  - 100.64.0.0/10
+  - 127.0.0.0/8
+  - 169.254.0.0/16
+  - 172.16.0.0/12
+  - 192.0.0.0/24
+  - 192.0.2.0/24
+  - 192.88.99.0/24
+  - 192.168.0.0/16
+  - 198.51.100.0/24
+  - 203.0.113.0/24
+  - 224.0.0.0/4
+  - 255.255.255.255/32
+
+dns:
+  bootstrap:
+    - system
+
+policy_groups:
+  - select:
+      name: All
+      policies:
+        - A
+        - B
+        - C
+        - D
+      flatten: true
+      hidden: true
+
+  # 将 A、B、C、D 对应的 urls: [] 改为订阅 URL 列表，每行一个 Egern 兼容订阅。
+  - external:
+      name: A
+      hidden: true
+      type: select
+      urls: []
+      update_interval: 604800
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+  - external:
+      name: B
+      hidden: true
+      type: select
+      urls: []
+      update_interval: 604800
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+  - external:
+      name: C
+      hidden: true
+      type: select
+      urls: []
+      update_interval: 604800
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+  - external:
+      name: D
+      hidden: true
+      type: select
+      urls: []
+      update_interval: 604800
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+
+  # 手动策略组
+  - select:
+      name: 香港节点
+      policies:
+        - 香港手动选择
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/HongKong.png
+  - select:
+      name: 美国节点
+      policies:
+        - 美国手动选择
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/UnitedStates.png
+  - select:
+      name: 日本节点
+      policies:
+        - 日本手动选择
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Japan.png
+  - select:
+      name: 新加坡节点
+      policies:
+        - 新加坡手动选择
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Singapore.png
+  - select:
+      name: 韩国节点
+      policies:
+        - 韩国手动选择
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Korea.png
+  - select:
+      name: 台湾节点
+      policies:
+        - 台湾手动选择
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
+  - select:
+      name: 家宽节点
+      policies:
+        - All
+      flatten: true
+      filter: "(?i)^(?=.*(家宽|home|宽带|broadband))"
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
+  - select:
+      name: 全部节点
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
+  - select:
+      name: 其他地区
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG|🇭🇰|🇨🇳|🇹🇼|🇺🇸|🇯🇵|🇸🇬|🇰🇷|港|台|臺|美|日|新(?!西[兰蘭])|狮|獅|韩|韓|首[尔爾]|서울|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|东京|大阪|埼玉|Tai[ -]?Wan|States|American|Japan|Singapore|Korea|Seoul|(?:^|[^a-z])(?:Hong(?:[ -]?Kong)?|HK|Tai|TW|US(?:A)?|JP|SG|KR)(?![a-z]))).+$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
+  - select:
+      name: 游戏节点
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
+  - select:
+      name: EMBY
+      policies:
+        - DIRECT
+        - EMBY节点
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
+  - select:
+      name: 兜底分流
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
+
+  # 地区手动选点
+  - select:
+      name: 香港手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/HongKong.png
+  - select:
+      name: 美国手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*(回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/UnitedStates.png
+  - select:
+      name: 日本手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Japan.png
+  - select:
+      name: 新加坡手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Singapore.png
+  - select:
+      name: 韩国手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Korea.png
+  - select:
+      name: 台湾手动选择
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?=.*(🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/flag/Taiwan.png
+
+  # Emby 手动选点
+  - select:
+      name: EMBY节点
+      policies:
+        - All
+      flatten: true
+      filter: "(?i)^(?=.*(emby))"
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
+
+rules:
+  - protocol:
+      match: stun
+      policy: REJECT
+
+  # 基础分流
+  - rule_set:
+      name: LAN
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Lan.list
+      policy: DIRECT
+      update_interval: 604800
+
+  # 手动列表
+  - rule_set:
+      name: 手动拒绝
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Reject.list
+      policy: REJECT
+      update_interval: 604800
+  - rule_set:
+      name: 直连
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list
+      policy: DIRECT
+      update_interval: 604800
+
+  # 苹果服务
+  - rule_set:
+      name: Apple Push Notification Service
+      match: https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: Apple ID
+      match: https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: App Store
+      match: https://kelee.one/Tool/Loon/Lsr/AppStore.lsr
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: Apple
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Apple.list
+      policy: DIRECT
+      update_interval: 604800
+
+  # Git
+  - rule_set:
+      name: GitHub
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitHub.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: GitLab
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitLab.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # 微软服务
+  - rule_set:
+      name: Microsoft
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Microsoft.list
+      policy: DIRECT
+      update_interval: 604800
+
+  # 游戏平台
+  - rule_set:
+      name: SteamCN
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/SteamCN.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: GameDownloadCN
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GameDownload.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: Steam
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Steam.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # AI
+  - rule_set:
+      name: AI
+      match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
+      policy: 家宽节点
+      update_interval: 604800
+  - rule_set:
+      name: Meta.list
+      match: https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list
+      policy: 美国节点
+      update_interval: 604800
+
+  # 其他
+  - rule_set:
+      name: Cloudflare.list
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Cloudflare.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Yandex.list
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Yandex.list
+      policy: 美国节点
+      update_interval: 604800
+
+  # 谷歌服务
+  - rule_set:
+      name: Google
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Google.list
+      policy: 美国节点
+      update_interval: 604800
+
+  # 手动列表
+  - rule_set:
+      name: 日本列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list
+      policy: 日本节点
+      update_interval: 604800
+  - rule_set:
+      name: 美国列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: 手动添加
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: 韩国列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/KR.list
+      policy: 韩国节点
+      update_interval: 604800
+
+  # 其他
+  - rule_set:
+      name: PikPak.list
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/PikPak.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: TikTok
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/TikTok.list
+      policy: 日本节点
+      update_interval: 604800
+
+  # 社交平台
+  - rule_set:
+      name: Twitter
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Twitter.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: Telegram
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Telegram.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Facebook
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Facebook.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: Instagram
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Instagram.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: Netflix
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Netflix.list
+      policy: 新加坡节点
+      update_interval: 604800
+  - rule_set:
+      name: Youtube
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/YouTube.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Disney
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Disney.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: WeChat
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/WeChat.list
+      policy: DIRECT
+      update_interval: 604800
+
+  # 游戏平台
+  - rule_set:
+      name: Epic
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Epic.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: Sony
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Sony.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Nintendo
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Nintendo.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # 其他
+  - rule_set:
+      name: Pixiv
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Pixiv.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Imgur
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Imgur.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: Reddit
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Reddit.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Discord
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Discord.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # 手动列表
+  - rule_set:
+      name: Comics
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # 用 Egern 的远程规则集接入 EMBY 策略组。
+  - rule_set:
+      name: Emby
+      match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/Emby.yaml
+      policy: EMBY
+      update_interval: 604800
+
+  # 广告拦截
+  - rule_set:
+      name: PornAds
+      match: https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list
+      policy: REJECT
+      update_interval: 604800
+      disabled: true
+
+  # 基础分流
+  - rule_set:
+      name: 中国大陆域名
+      match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/ChinaDomain.yaml
+      policy: DIRECT
+      update_interval: 604800
+  - geoip:
+      match: CN
+      policy: DIRECT
+  - default:
+      policy: 兜底分流
+
+# 使用以下模块的 HTTPS 重写功能时，在 Egern 中生成并信任 MITM 证书。
+mitm:
+  enabled: true
+
+modules:
+  # 订阅解析由 Egern 处理。这里保留服务工具和应用插件。
+  - url: https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Egern.yaml
+    name: "Sub-Store"
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.beta.egern.yaml
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.surge.sgmodule
+    name: "BoxJs"
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partF/FanQieNovel.lpx
+    update_interval: 604800
+  - url: https://yfamilys.com/plugin/fanqienovel.plugin
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/zeroskylian/conf/main/Loon/Plugins/%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.plugin
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/weibo.plugin
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx
+    enabled: false
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx
+    enabled: false
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/YoudaoTrans_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx
+    enabled: false
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx
+    enabled: false
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx
+    enabled: false
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/ColorfulClouds_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx
+    enabled: false
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx
+    update_interval: 604800
+  - url: https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx
+    update_interval: 604800
+
+  - url: https://raw.githubusercontent.com/fangkuia/XPTV/main/X/xptv.plugin
+    enabled: false
+    update_interval: 604800
+  - url: https://raw.githubusercontent.com/Yswag/for-own-use/main/loon-plugin/cmsAdblock.plugin
+    enabled: false
+    update_interval: 604800

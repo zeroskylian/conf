@@ -1,0 +1,238 @@
+# Loon 手动配置
+# 上游时间: 2026-11-05 19:37:56
+
+[General]
+ip-mode = v4-only
+ipv6-vif = auto
+dns-server = system
+sni-sniffing = true
+disable-stun = true
+dns-reject-mode = LoopbackIP
+domain-reject-mode = DNS
+udp-fallback-mode = REJECT
+wifi-access-http-port = 7222
+wifi-access-socks5-port = 7221
+allow-wifi-access = false
+interface-mode = auto
+test-timeout = 5
+disconnect-on-policy-change = false
+internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
+proxy-test-url = http://www.gstatic.com/generate_204
+# geoip_db_url: https://geodata.kelee.one/Country-Masaiki.mmdb
+# asn_db_url: https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb
+geoip-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-without-asn.mmdb
+ipasn-url = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
+skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlynatics.com
+bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.51.100.0/24,203.0.113.0/24,224.0.0.0/4,255.255.255.255/32
+
+[Proxy]
+
+[Remote Proxy]
+
+[Remote Filter]
+全球select = NameRegex, FilterKey = "(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$"
+其他select = NameRegex, FilterKey = "(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG|🇭🇰|🇨🇳|🇹🇼|🇺🇸|🇯🇵|🇸🇬|🇰🇷|港|台|臺|美|日|新(?!西[兰蘭])|狮|獅|韩|韓|首[尔爾]|서울|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|东京|大阪|埼玉|Tai[ -]?Wan|States|American|Japan|Singapore|Korea|Seoul|(?:^|[^a-z])(?:Hong(?:[ -]?Kong)?|HK|Tai|TW|US(?:A)?|JP|SG|KR)(?![a-z]))).+$"
+香港select = NameRegex, FilterKey = "^(?=.*((?i)🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
+美国select = NameRegex, FilterKey = "^(?=.*((?i)🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*((?i)回国|emby|EMBY|Emby|校园|游戏|🎮|(\b(GAME)\b))).*$"
+日本select = NameRegex, FilterKey = "^(?=.*((?i)🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
+新加坡select = NameRegex, FilterKey = "^(?=.*((?i)🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
+韩国select = NameRegex, FilterKey = "^(?=.*((?i)🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
+台湾select = NameRegex, FilterKey = "^(?=.*((?i)🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
+家宽select = NameRegex, FilterKey = "^(?=.*((?i)家宽|home|宽带|broadband))"
+EMBY节点 = NameRegex, FilterKey = "^(?=.*((?i)emby))"
+
+[Proxy Group]
+# 手动策略组
+香港节点 = select,香港时延优选,香港故障转移,香港select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/HongKong.png
+美国节点 = select,美国时延优选,美国故障转移,美国select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/UnitedStates.png
+日本节点 = select,日本时延优选,日本故障转移,日本select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Japan.png
+新加坡节点 = select,新加坡时延优选,新加坡故障转移,新加坡select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Singapore.png
+韩国节点 = select,韩国时延优选,韩国故障转移,韩国select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Korea.png
+台湾节点 = select,台湾时延优选,台湾故障转移,台湾select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
+家宽节点 = select,家宽select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
+全部节点 = select,全球select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
+其他地区 = select,其他select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
+游戏节点 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
+
+EMBY = select,DIRECT,EMBY节点,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
+
+兜底分流 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
+# --------------------------------
+
+# 时延优选
+香港时延优选 = url-test,香港select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/HongKong.png
+美国时延优选 = url-test,美国select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/UnitedStates.png
+日本时延优选 = url-test,日本select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Japan.png
+新加坡时延优选 = url-test,新加坡select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Singapore.png
+韩国时延优选 = url-test,韩国select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Korea.png
+台湾时延优选 = url-test,台湾select,interval = 60,tolerance = 50,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Taiwan.png
+# --------------------------------
+
+# 故障转移
+香港故障转移 = fallback,香港select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/HongKong.png
+美国故障转移 = fallback,美国select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/UnitedStates.png
+日本故障转移 = fallback,日本select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Japan.png
+新加坡故障转移 = fallback,新加坡select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Singapore.png
+韩国故障转移 = fallback,韩国select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Korea.png
+台湾故障转移 = fallback,台湾select,interval = 60,max-timeout = 2000,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
+# --------------------------------
+
+[Rule]
+
+# 当配置文件中没有任何有效策略组时，Loon将使用内置的PROXY策略组
+# 当配置文件中存在有效的策略组时，内置的PROXY策略组将不再允许被调用，仅可使用用户配置的策略组
+# 配置文件已自带远程GEOIP, cn, DIRECT规则，请勿在此添加
+# 请勿修改远程CN REGION规则的排序甚至删除
+
+FINAL,兜底分流
+
+[Remote Rule]
+
+# > 基础分流
+https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
+
+# > 手动列表
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Reject.list, policy=REJECT, tag=手动拒绝, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list, policy=DIRECT, tag=直连, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list, policy=日本节点, tag=日本列表, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list, policy=美国节点, tag=美国列表, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, policy=香港节点, tag=手动添加, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/KR.list, policy=韩国节点, tag=韩国列表, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list, policy=香港节点, tag=Comics, enabled=true
+
+# > 苹果服务
+https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
+https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr, policy=DIRECT, tag=Apple ID, enabled=true
+https://kelee.one/Tool/Loon/Lsr/AppStore.lsr, policy=DIRECT, tag=App Store, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Apple/Apple.list, policy=DIRECT, tag=Apple, enabled=true
+
+# > 微软服务
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list, policy=DIRECT, tag=Microsoft, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/OneDrive/OneDrive.list, policy=DIRECT, tag=OneDrive, enabled=true
+
+# > 谷歌服务
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Google/Google.list, policy=美国节点, tag=Google, enabled=true
+
+# > 游戏平台
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list, policy=DIRECT, tag=SteamCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list, policy=香港节点, tag=Steam, enabled=true
+
+# > AI
+https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=家宽节点, tag=AI, enabled=true
+https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
+
+# > Git
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
+
+# > 社交平台
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Telegram/Telegram.list, policy=香港节点, tag=Telegram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Facebook/Facebook.list, policy=美国节点, tag=Facebook, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Instagram/Instagram.list, policy=美国节点, tag=Instagram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list, policy=新加坡节点, tag=Netflix, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list, policy=香港节点, tag=Disney, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/WeChat/WeChat.list, policy=DIRECT, tag=WeChat, enabled=true
+
+# > 游戏平台
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Epic/Epic.list, policy=游戏节点, tag=Epic, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Sony/Sony.list, policy=游戏节点, tag=Sony, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Nintendo/Nintendo.list, policy=游戏节点, tag=Nintendo, enabled=true
+
+# > 其他
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list, policy=香港节点, tag=Pixiv, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Imgur/Imgur.list, policy=美国节点, tag=Imgur, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Reddit/Reddit.list, policy=香港节点, tag=Reddit, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Discord/Discord.list, policy=香港节点, tag=Discord, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list, policy=美国节点, tag=Cloudflare.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Yandex/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/PikPak/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
+https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=日本节点, tag=TikTok, enabled=true
+
+# > 广告拦截
+https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list, policy=REJECT, tag=PornAds, enabled=false
+
+# > 基础分流
+https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
+
+[Host]
+
+[Rewrite]
+
+[Script]
+
+[Plugin]
+https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, pin=true, enabled=true
+https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin, policy=香港节点, tag=Sub-Store, pin=true, enabled=true
+https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin, policy=香港节点, pin=true, enabled=true
+https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, pin=true, enabled=true
+https://raw.githubusercontent.com/mc2u/Loon/refs/heads/main/Plugins/loon_resource_parser.lpx, pin=true, enabled=true
+https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=香港节点, tag=BoxJs, pin=true, enabled=true
+Emby.plugin, policy=EMBY, tag=Emby, enabled=true
+https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx, enabled=true
+https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, enabled=false
+https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin, enabled=false
+https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin, enabled=false
+https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, enabled=false
+https://rucu6.pages.dev/Plugins/zhihu.lpx, enabled=true
+https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partF/FanQieNovel.lpx, enabled=true
+https://yfamilys.com/plugin/fanqienovel.plugin, enabled=true
+https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx, enabled=true
+https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/XWebAds.plugin, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Loon/Plugins/%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.plugin, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx, enabled=true
+https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/weibo.plugin, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx, policy=DIRECT, enabled=true
+
+https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, pin=true, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, pin=true, enabled=true
+
+https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx, enabled=true
+
+https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx, enabled=false
+https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx, enabled=false
+https://kelee.one/Tool/Loon/Lpx/YoudaoTrans_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx, enabled=false
+https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx, enabled=false
+https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx, enabled=false
+https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/ColorfulClouds_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx, enabled=false
+https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx, enabled=true
+
+
+https://raw.githubusercontent.com/fangkuia/XPTV/main/X/xptv.plugin, enabled=false
+https://raw.githubusercontent.com/Yswag/for-own-use/main/loon-plugin/cmsAdblock.plugin, enabled=false
+
+[Mitm]
+hostname = 
+ca-p12 = 
+ca-passphrase = 
+skip-server-cert-verify = false
