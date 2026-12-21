@@ -653,7 +653,7 @@ modules:
     update_interval: 604800
   - url: https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx
     update_interval: 604800
-  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/weibo.plugin
+  - url: https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/plugin/split/partW/WeiBo.lpx
     update_interval: 604800
   - url: https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx
     update_interval: 604800

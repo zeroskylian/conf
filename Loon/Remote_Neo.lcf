@@ -170,7 +170,6 @@ https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-par
 https://raw.githubusercontent.com/mc2u/Loon/refs/heads/main/Plugins/loon_resource_parser.lpx, pin=true, enabled=true
 https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=香港节点, tag=BoxJs, pin=true, enabled=true
 Emby.plugin, policy=EMBY, tag=Emby, enabled=true
-https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx, enabled=true
 https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, enabled=false
 https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin, enabled=false
 https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin, enabled=false
@@ -179,11 +178,11 @@ https://rucu6.pages.dev/Plugins/zhihu.lpx, enabled=true
 https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partF/FanQieNovel.lpx, enabled=true
 https://yfamilys.com/plugin/fanqienovel.plugin, enabled=true
 https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx, enabled=true
-https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/XWebAds.plugin, enabled=true
+https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/plugin/split/partX/XWebAds.lpx, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Loon/Plugins/%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.plugin, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx, enabled=true
-https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/weibo.plugin, enabled=true
+https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/plugin/split/partW/WeiBo.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx, policy=DIRECT, enabled=true
 
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
