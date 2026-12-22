@@ -378,9 +378,6 @@ proxy-groups:
   - name: Comic
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Clubhouse.png
-  - name: Pikpak
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Pikpak.png
   - name: 兜底分流
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
@@ -532,6 +529,10 @@ rule-providers:
     <<: *YamlRuleProviders
     path: ./rules/new/Pikpak.yaml
     url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/PikPak.yaml
+  Pixiv:
+    <<: *RuleProviders
+    path: ./rules/new/Pixiv.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Pixiv.list
   Microsoft:
     <<: *YamlRuleProviders
     path: ./rules/new/Microsoft.yaml
@@ -564,39 +565,43 @@ rules:
   - RULE-SET,RejectManual,REJECT
   # 手动直连优先于通用分流规则
   - RULE-SET,DirectManual,DIRECT
-  - RULE-SET,WeChat,DIRECT
-  - RULE-SET,Pikpak,Pikpak
-  - RULE-SET,Github,国外网站
-  - RULE-SET,GitLab,国外网站
-  - RULE-SET,Discord,国外网站
-  - RULE-SET,Microsoft,微软服务
-  - RULE-SET,Direct,DIRECT
-  - RULE-SET,AI,AI
-  - RULE-SET,Apple,苹果服务
-  - RULE-SET,AppleProxy,香港节点
-  - RULE-SET,YouTube,谷歌服务
-  - RULE-SET,Google,谷歌服务
-  - RULE-SET,Telegram,电报消息
-  - RULE-SET,Twitter,推特消息
-  - RULE-SET,GameDownload,DIRECT
-  - RULE-SET,SteamCN,DIRECT
-  - RULE-SET,Steam,游戏平台
-  - RULE-SET,Epic,游戏平台
-  - RULE-SET,Emby,Emby
-  - RULE-SET,Spotify,Spotify
-  - RULE-SET,Bahamut,国际媒体
-  - RULE-SET,Netflix,国际媒体
-  - RULE-SET,Disney,国际媒体
-  - RULE-SET,PrimeVideo,国际媒体
-  - RULE-SET,HBO,国际媒体
-  - RULE-SET,Tiktok,国际媒体
-  - RULE-SET,Bing,AI
-  - RULE-SET,Yandex,谷歌服务
+  - RULE-SET,Comics,Comic
   - RULE-SET,JPList,日本节点
   - RULE-SET,USList,美国节点
   - RULE-SET,Manual,国外网站
-  - RULE-SET,Comics,Comic
   - RULE-SET,KRList,韩国节点
+  - RULE-SET,Github,国外网站
+  - RULE-SET,GitLab,国外网站
+  - RULE-SET,AI,AI
+  - RULE-SET,Apple,苹果服务
+  - RULE-SET,AppleProxy,香港节点
+  - RULE-SET,Bing,AI
+  - RULE-SET,Microsoft,微软服务
+  - RULE-SET,YouTube,谷歌服务
+  - RULE-SET,Google,谷歌服务
+  - RULE-SET,Yandex,谷歌服务
+  - RULE-SET,Telegram,电报消息
+  - RULE-SET,Discord,国外网站
+  - RULE-SET,Twitter,推特消息
+  - RULE-SET,WeChat,DIRECT
+  - RULE-SET,GameDownload,DIRECT
+  - RULE-SET,SteamCN,DIRECT
+  - RULE-SET,Epic,游戏平台
+  - RULE-SET,Steam,游戏平台
+  - RULE-SET,Emby,Emby
+  - RULE-SET,Netflix,国际媒体
+  - RULE-SET,Disney,国际媒体
+  - RULE-SET,Spotify,Spotify
+  - RULE-SET,Bahamut,国际媒体
+  - RULE-SET,PrimeVideo,国际媒体
+  - RULE-SET,HBO,国际媒体
+  - RULE-SET,Tiktok,国际媒体
+
+  # 其他
+  - RULE-SET,Pikpak,国外网站
+  - RULE-SET,Pixiv,Comic
+
+  - RULE-SET,Direct,DIRECT
   - RULE-SET,Proxy,兜底分流
   - GEOIP,CN,DIRECT
   - MATCH,兜底分流

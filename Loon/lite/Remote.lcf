@@ -70,17 +70,23 @@ FINAL,兜底分流
 
 [Remote Rule]
 
-# > 基础分流
+# > 局域网
 https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
 
 # > 手动列表
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Reject.list, policy=REJECT, tag=手动拒绝, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list, policy=DIRECT, tag=直连, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list, policy=香港节点, tag=Comics, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list, policy=日本节点, tag=日本列表, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list, policy=美国节点, tag=美国列表, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, policy=香港节点, tag=手动添加, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/KR.list, policy=韩国节点, tag=韩国列表, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list, policy=香港节点, tag=Comics, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
+
+# > AI
+https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=家宽节点, tag=AI, enabled=true
+https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
 
 # > 苹果服务
 https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
@@ -94,49 +100,41 @@ https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/O
 
 # > 谷歌服务
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Google/Google.list, policy=美国节点, tag=Google, enabled=true
-
-# > 游戏平台
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list, policy=DIRECT, tag=SteamCN, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list, policy=香港节点, tag=Steam, enabled=true
-
-# > AI
-https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=家宽节点, tag=AI, enabled=true
-https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
-
-# > Git
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Yandex/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
 
 # > 社交平台
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Telegram/Telegram.list, policy=香港节点, tag=Telegram, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Discord/Discord.list, policy=香港节点, tag=Discord, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Facebook/Facebook.list, policy=美国节点, tag=Facebook, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Instagram/Instagram.list, policy=美国节点, tag=Instagram, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list, policy=新加坡节点, tag=Netflix, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list, policy=香港节点, tag=Disney, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Reddit/Reddit.list, policy=香港节点, tag=Reddit, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/WeChat/WeChat.list, policy=DIRECT, tag=WeChat, enabled=true
 
 # > 游戏平台
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list, policy=DIRECT, tag=GameDownloadCN, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list, policy=DIRECT, tag=SteamCN, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Epic/Epic.list, policy=游戏节点, tag=Epic, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Sony/Sony.list, policy=游戏节点, tag=Sony, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list, policy=香港节点, tag=Steam, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Nintendo/Nintendo.list, policy=游戏节点, tag=Nintendo, enabled=true
+
+# > 流媒体
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list, policy=新加坡节点, tag=Netflix, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list, policy=香港节点, tag=Disney, enabled=true
 
 # > 其他
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list, policy=香港节点, tag=Pixiv, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Imgur/Imgur.list, policy=美国节点, tag=Imgur, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Reddit/Reddit.list, policy=香港节点, tag=Reddit, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Discord/Discord.list, policy=香港节点, tag=Discord, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list, policy=美国节点, tag=Cloudflare.list, enabled=true
-https://raw.githubusercontent.com/zeroskylian/ios_rule_script/refs/heads/master/rule/Loon/Yandex/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
 https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/PikPak/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
 https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=日本节点, tag=TikTok, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Imgur/Imgur.list, policy=美国节点, tag=Imgur, enabled=true
+https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list, policy=美国节点, tag=Cloudflare.list, enabled=true
 
 # > 广告拦截
 https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list, policy=REJECT, tag=PornAds, enabled=false
 
-# > 基础分流
+# > 中国大陆分流
 https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
@@ -196,17 +194,13 @@ https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx, enabled=false
 https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx, enabled=true
 
 
 https://raw.githubusercontent.com/fangkuia/XPTV/main/X/xptv.plugin, enabled=false

@@ -368,7 +368,7 @@ rules:
       match: stun
       policy: REJECT
 
-  # 基础分流
+  # 局域网
   - rule_set:
       name: LAN
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Lan.list
@@ -385,6 +385,53 @@ rules:
       name: 直连
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list
       policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: Comics
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: 日本列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list
+      policy: 日本节点
+      update_interval: 604800
+  - rule_set:
+      name: 美国列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: 手动添加
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: 韩国列表
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/KR.list
+      policy: 韩国节点
+      update_interval: 604800
+  - rule_set:
+      name: GitHub
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: GitLab
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # AI
+  - rule_set:
+      name: AI
+      match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
+      policy: 家宽节点
+      update_interval: 604800
+  - rule_set:
+      name: Meta.list
+      match: https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list
+      policy: 美国节点
       update_interval: 604800
 
   # 苹果服务
@@ -421,52 +468,11 @@ rules:
       policy: DIRECT
       update_interval: 604800
 
-  # 游戏平台
+  # 谷歌服务
   - rule_set:
-      name: SteamCN
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list
-      policy: DIRECT
-      update_interval: 604800
-  - rule_set:
-      name: GameDownloadCN
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list
-      policy: DIRECT
-      update_interval: 604800
-  - rule_set:
-      name: Steam
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list
-      policy: 香港节点
-      update_interval: 604800
-
-  # AI
-  - rule_set:
-      name: AI
-      match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
-      policy: 家宽节点
-      update_interval: 604800
-  - rule_set:
-      name: Meta.list
-      match: https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list
+      name: Google
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Google/Google.list
       policy: 美国节点
-      update_interval: 604800
-
-  # Git
-  - rule_set:
-      name: GitHub
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitHub/GitHub.list
-      policy: 香港节点
-      update_interval: 604800
-  - rule_set:
-      name: GitLab
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/GitLab/GitLab.list
-      policy: 香港节点
-      update_interval: 604800
-
-  # 其他
-  - rule_set:
-      name: Cloudflare.list
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list
-      policy: 香港节点
       update_interval: 604800
   - rule_set:
       name: Yandex.list
@@ -474,57 +480,21 @@ rules:
       policy: 美国节点
       update_interval: 604800
 
-  # 谷歌服务
-  - rule_set:
-      name: Google
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Google/Google.list
-      policy: 美国节点
-      update_interval: 604800
-
-  # 手动列表
-  - rule_set:
-      name: 日本列表
-      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list
-      policy: 日本节点
-      update_interval: 604800
-  - rule_set:
-      name: 美国列表
-      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list
-      policy: 美国节点
-      update_interval: 604800
-  - rule_set:
-      name: 手动添加
-      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list
-      policy: 香港节点
-      update_interval: 604800
-  - rule_set:
-      name: 韩国列表
-      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/KR.list
-      policy: 韩国节点
-      update_interval: 604800
-
-  # 其他
-  - rule_set:
-      name: PikPak.list
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/PikPak/PikPak.list
-      policy: 香港节点
-      update_interval: 604800
-  - rule_set:
-      name: TikTok
-      match: https://kelee.one/Tool/Loon/Lsr/TikTok.lsr
-      policy: 日本节点
-      update_interval: 604800
-
   # 社交平台
-  - rule_set:
-      name: Twitter
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list
-      policy: 美国节点
-      update_interval: 604800
   - rule_set:
       name: Telegram
       match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Telegram/Telegram.list
       policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Discord
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Discord/Discord.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Twitter
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Twitter/Twitter.list
+      policy: 美国节点
       update_interval: 604800
   - rule_set:
       name: Facebook
@@ -537,18 +507,8 @@ rules:
       policy: 美国节点
       update_interval: 604800
   - rule_set:
-      name: Netflix
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list
-      policy: 新加坡节点
-      update_interval: 604800
-  - rule_set:
-      name: Youtube
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list
-      policy: 香港节点
-      update_interval: 604800
-  - rule_set:
-      name: Disney
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list
+      name: Reddit
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Reddit/Reddit.list
       policy: 香港节点
       update_interval: 604800
   - rule_set:
@@ -558,6 +518,16 @@ rules:
       update_interval: 604800
 
   # 游戏平台
+  - rule_set:
+      name: GameDownloadCN
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Game/GameDownloadCN/GameDownloadCN.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: SteamCN
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list
+      policy: DIRECT
+      update_interval: 604800
   - rule_set:
       name: Epic
       match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Epic/Epic.list
@@ -569,37 +539,13 @@ rules:
       policy: 香港节点
       update_interval: 604800
   - rule_set:
+      name: Steam
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Steam/Steam.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
       name: Nintendo
       match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Nintendo/Nintendo.list
-      policy: 香港节点
-      update_interval: 604800
-
-  # 其他
-  - rule_set:
-      name: Pixiv
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list
-      policy: 香港节点
-      update_interval: 604800
-  - rule_set:
-      name: Imgur
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Imgur/Imgur.list
-      policy: 美国节点
-      update_interval: 604800
-  - rule_set:
-      name: Reddit
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Reddit/Reddit.list
-      policy: 香港节点
-      update_interval: 604800
-  - rule_set:
-      name: Discord
-      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Discord/Discord.list
-      policy: 香港节点
-      update_interval: 604800
-
-  # 手动列表
-  - rule_set:
-      name: Comics
-      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list
       policy: 香港节点
       update_interval: 604800
 
@@ -610,6 +556,50 @@ rules:
       policy: EMBY
       update_interval: 604800
 
+  # 流媒体
+  - rule_set:
+      name: Youtube
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/YouTube/YouTube.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Netflix
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Netflix/Netflix.list
+      policy: 新加坡节点
+      update_interval: 604800
+  - rule_set:
+      name: Disney
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Disney/Disney.list
+      policy: 香港节点
+      update_interval: 604800
+
+  # 其他
+  - rule_set:
+      name: Pixiv
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: PikPak.list
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/PikPak/PikPak.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: TikTok
+      match: https://kelee.one/Tool/Loon/Lsr/TikTok.lsr
+      policy: 日本节点
+      update_interval: 604800
+  - rule_set:
+      name: Imgur
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Imgur/Imgur.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: Cloudflare.list
+      match: https://raw.githubusercontent.com/zeroskylian/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list
+      policy: 香港节点
+      update_interval: 604800
+
   # 广告拦截
   - rule_set:
       name: PornAds
@@ -618,7 +608,7 @@ rules:
       update_interval: 604800
       disabled: true
 
-  # 基础分流
+  # 中国大陆分流
   - rule_set:
       name: 中国大陆域名
       match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/ChinaDomain.yaml
