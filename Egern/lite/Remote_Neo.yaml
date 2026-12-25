@@ -143,6 +143,29 @@ policy_groups:
       filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG))(?!(?:(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))).*$).+$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
   - select:
+      name: 节点选择
+      policies:
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 手动选择
+        - 全部节点
+        - 其他地区
+        - 家宽节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+  - select:
+      name: 手动选择
+      policies:
+        - DIRECT
+        - All
+      flatten: true
+      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
+  - select:
       name: AI
       policies:
         - 家宽节点
@@ -213,6 +236,18 @@ policy_groups:
         - 全部节点
         - DIRECT
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Spotify.png
+  - select:
+      name: 哔哩哔哩
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Bilibili.png
   - select:
       name: 国际媒体
       policies:
@@ -286,7 +321,7 @@ policy_groups:
         - 全部节点
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
   - select:
-      name: EMBY
+      name: Emby
       policies:
         - DIRECT
         - 香港节点
@@ -345,7 +380,7 @@ rules:
   - rule_set:
       name: 手动添加
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list
-      policy: 香港节点
+      policy: 节点选择
       update_interval: 604800
   - rule_set:
       name: 韩国列表
@@ -355,12 +390,12 @@ rules:
   - rule_set:
       name: GitHub
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitHub.list
-      policy: 香港节点
+      policy: 节点选择
       update_interval: 604800
   - rule_set:
       name: GitLab
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitLab.list
-      policy: 香港节点
+      policy: 节点选择
       update_interval: 604800
   - rule_set:
       name: 通用直连
@@ -370,7 +405,7 @@ rules:
   - rule_set:
       name: 通用代理
       match: https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Proxy.list
-      policy: 香港节点
+      policy: 节点选择
       update_interval: 604800
 
   # AI
@@ -465,7 +500,7 @@ rules:
   - rule_set:
       name: Discord
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Discord.list
-      policy: 香港节点
+      policy: 节点选择
       update_interval: 604800
   - rule_set:
       name: Twitter
@@ -525,11 +560,11 @@ rules:
       policy: 香港节点
       update_interval: 604800
 
-  # 用 Egern 的远程规则集接入 EMBY 策略组。
+  # 用 Egern 的远程规则集接入 Emby 策略组。
   - rule_set:
       name: Emby
       match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/Emby.yaml
-      policy: EMBY
+      policy: Emby
       update_interval: 604800
 
   # 流媒体
@@ -574,7 +609,7 @@ rules:
   - rule_set:
       name: PikPak.list
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/PikPak.list
-      policy: 香港节点
+      policy: 节点选择
       update_interval: 604800
   - rule_set:
       name: TikTok
@@ -603,7 +638,7 @@ rules:
   - rule_set:
       name: BiliBili
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list
-      policy: DIRECT
+      policy: 哔哩哔哩
       update_interval: 604800
   - rule_set:
       name: ChinaMedia

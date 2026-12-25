@@ -154,7 +154,7 @@ FilterOther: &FilterOther '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|�
 AllGroup: &AllGroup
   type: select
   proxies:
-    - 手动切换
+    - 手动选择
     - 香港节点
     - 美国节点
     - 日本节点
@@ -162,7 +162,7 @@ AllGroup: &AllGroup
     - 韩国节点
     - 台湾节点
     - 全部节点
-    - 家宽
+    - 家宽节点
     - DIRECT
 
 AllProvider: &AllProvider
@@ -240,7 +240,7 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
     use: *AllProvider
     filter: *FilterTW
-  - name: 家宽
+  - name: 家宽节点
     <<: *Select
     filter: *FilterHome
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
@@ -248,10 +248,10 @@ proxy-groups:
     <<: *Select
     filter: *FilterOther
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
-  - name: 国外网站
+  - name: 节点选择
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
-  - name: 手动切换
+  - name: 手动选择
     type: select
     include-all: true
     filter: *FilterAll
@@ -264,7 +264,7 @@ proxy-groups:
       - 台湾节点
       - 全部节点
       - 其他地区
-      - 家宽
+      - 家宽节点
       - DIRECT
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Safari.png
   - name: AI
@@ -276,16 +276,28 @@ proxy-groups:
   - name: 兜底分流
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
-  - name: 电报消息
+  - name: Telegram
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Telegram.png
-  - name: 推特消息
+  - name: Twitter
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Twitter.png
   - name: Spotify
     hidden: true
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Spotify.png
+  - name: 哔哩哔哩
+    type: select
+    proxies:
+      - DIRECT
+      - 香港节点
+      - 美国节点
+      - 日本节点
+      - 新加坡节点
+      - 韩国节点
+      - 台湾节点
+      - 全部节点
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Bilibili.png
   - name: 国际媒体
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/YouTube.png
@@ -310,7 +322,7 @@ proxy-groups:
   - name: 苹果服务
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Apple.png
-  - name: 游戏平台
+  - name: 游戏节点
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
   - name: Emby
@@ -566,12 +578,12 @@ rules:
   - RULE-SET,Comics,Comic
   - RULE-SET,JPList,日本节点
   - RULE-SET,USList,美国节点
-  - RULE-SET,Manual,国外网站
+  - RULE-SET,Manual,节点选择
   - RULE-SET,KRList,韩国节点
-  - RULE-SET,Github,国外网站
-  - RULE-SET,GitLab,国外网站
+  - RULE-SET,Github,节点选择
+  - RULE-SET,GitLab,节点选择
   - RULE-SET,Direct,DIRECT
-  - RULE-SET,Proxy,兜底分流
+  - RULE-SET,Proxy,节点选择
   - RULE-SET,OpenAI,AI
   - RULE-SET,Anthropic,AI
   - RULE-SET,Gemini,AI
@@ -586,20 +598,20 @@ rules:
   - RULE-SET,YouTube,国际媒体
   - RULE-SET,Google,谷歌服务
   - RULE-SET,Yandex,谷歌服务
-  - RULE-SET,Telegram,电报消息
-  - RULE-SET,Discord,国外网站
+  - RULE-SET,Telegram,Telegram
+  - RULE-SET,Discord,节点选择
   - RULE-SET,Facebook,美国节点
   - RULE-SET,Instagram,美国节点
   - RULE-SET,Reddit,香港节点
   - RULE-SET,Threads,美国节点
-  - RULE-SET,Twitter,推特消息
+  - RULE-SET,Twitter,Twitter
   - RULE-SET,WeChat,DIRECT
   - RULE-SET,GameDownload,DIRECT
   - RULE-SET,SteamCN,DIRECT
-  - RULE-SET,Epic,游戏平台
-  - RULE-SET,Sony,游戏平台
-  - RULE-SET,Steam,游戏平台
-  - RULE-SET,Nintendo,游戏平台
+  - RULE-SET,Epic,游戏节点
+  - RULE-SET,Sony,游戏节点
+  - RULE-SET,Steam,游戏节点
+  - RULE-SET,Nintendo,游戏节点
   - RULE-SET,Emby,Emby
   - RULE-SET,Netflix,国际媒体
   - RULE-SET,Disney,国际媒体
@@ -610,11 +622,11 @@ rules:
   - RULE-SET,Tiktok,国际媒体
 
   # 其他
-  - RULE-SET,Pikpak,国外网站
+  - RULE-SET,Pikpak,节点选择
   - RULE-SET,Pixiv,Comic
 
   - RULE-SET,Imgur,美国节点
-  - RULE-SET,BiliBili,DIRECT
+  - RULE-SET,BiliBili,哔哩哔哩
   - RULE-SET,Cloudflare,香港节点
   - RULE-SET,ChinaMedia,国内媒体
   - RULE-SET,GlobalMedia,国际媒体

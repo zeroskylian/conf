@@ -51,12 +51,15 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 台湾节点 = select,台湾select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
 家宽节点 = select,家宽select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
 其他地区 = select,其他select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
+节点选择 = select,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,手动选择,全部节点,其他地区,家宽节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+手动选择 = select,DIRECT,全球select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
 AI = select,家宽节点,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/OpenAI.png
 Comic = select,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Comic.png
 兜底分流 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
 Telegram = select,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Telegram.png
 Twitter = select,美国节点,香港节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Twitter.png
 Spotify = select,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Spotify.png
+哔哩哔哩 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Bilibili.png
 国际媒体 = select,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
 国内媒体 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
 谷歌服务 = select,美国节点,香港节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/GoogleSearch.png
@@ -64,7 +67,7 @@ Spotify = select,香港节点,美国节点,日本节点,新加坡节点,韩国�
 苹果服务 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Apple.png
 游戏节点 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
 
-EMBY = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
+Emby = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
 
 广告拦截 = select,REJECT,DIRECT,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Reject.png
 # --------------------------------
@@ -89,12 +92,12 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Direct.list, polic
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list, policy=Comic, tag=Comics, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/JP.list, policy=日本节点, tag=日本列表, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/US.list, policy=美国节点, tag=美国列表, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, policy=香港节点, tag=手动添加, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Manual.list, policy=节点选择, tag=手动添加, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/KR.list, policy=韩国节点, tag=韩国列表, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitHub.list, policy=香港节点, tag=GitHub, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitHub.list, policy=节点选择, tag=GitHub, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitLab.list, policy=节点选择, tag=GitLab, enabled=true
 https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Direct.list, policy=DIRECT, tag=通用直连, enabled=true
-https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Proxy.list, policy=香港节点, tag=通用代理, enabled=true
+https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Proxy.list, policy=节点选择, tag=通用代理, enabled=true
 
 # > AI
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list, policy=AI, tag=OpenAI, enabled=true
@@ -121,7 +124,7 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Yandex.list, po
 # > 社交平台
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Threads.list, policy=美国节点, tag=Threads, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Telegram.list, policy=Telegram, tag=Telegram, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Discord.list, policy=香港节点, tag=Discord, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Discord.list, policy=节点选择, tag=Discord, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Twitter.list, policy=Twitter, tag=Twitter, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Facebook.list, policy=美国节点, tag=Facebook, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Instagram.list, policy=美国节点, tag=Instagram, enabled=true
@@ -146,7 +149,7 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/PrimeVid
 
 # > 其他
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Pixiv.list, policy=Comic, tag=Pixiv, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/PikPak.list, policy=香港节点, tag=PikPak.list, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/PikPak.list, policy=节点选择, tag=PikPak.list, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/BM/TikTok.list, policy=日本节点, tag=TikTok, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Imgur.list, policy=美国节点, tag=Imgur, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Cloudflare.list, policy=美国节点, tag=Cloudflare.list, enabled=true
@@ -154,7 +157,7 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Cloudflare.list
 # > 广告拦截
 https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list, policy=广告拦截, tag=PornAds, enabled=false
 
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list, policy=DIRECT, tag=BiliBili, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list, policy=哔哩哔哩, tag=BiliBili, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaMedia.list, policy=国内媒体, tag=ChinaMedia, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GlobalMedia.list, policy=国际媒体, tag=GlobalMedia, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list, policy=DIRECT, tag=ChinaASN, enabled=true
@@ -175,7 +178,7 @@ https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-
 https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, pin=true, enabled=true
 https://raw.githubusercontent.com/mc2u/Loon/refs/heads/main/Plugins/loon_resource_parser.lpx, pin=true, enabled=true
 https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=香港节点, tag=BoxJs, pin=true, enabled=true
-Emby.plugin, policy=EMBY, tag=Emby, enabled=true
+Emby.plugin, policy=Emby, tag=Emby, enabled=true
 https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, enabled=false
 https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin, enabled=false
 https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin, enabled=false
