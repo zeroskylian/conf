@@ -51,6 +51,7 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 家宽节点 = select,家宽select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
 全部节点 = select,全球select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
 其他地区 = select,其他select,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
+AI = select,家宽节点,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/OpenAI.png
 游戏节点 = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
 
 EMBY = select,DIRECT,香港节点,美国节点,日本节点,新加坡节点,韩国节点,台湾节点,全部节点,img-url = https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
@@ -104,12 +105,12 @@ https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Direct.list, policy=
 https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Proxy.list, policy=香港节点, tag=通用代理, enabled=true
 
 # > AI
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list, policy=家宽节点, tag=OpenAI, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list, policy=家宽节点, tag=Anthropic, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list, policy=家宽节点, tag=Gemini, enabled=true
-https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list, policy=家宽节点, tag=ThirdPartyAI, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list, policy=AI, tag=OpenAI, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list, policy=AI, tag=Anthropic, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list, policy=AI, tag=Gemini, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list, policy=AI, tag=ThirdPartyAI, enabled=true
 https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
-https://hub.kelee.one/rules/loon/AI.lsr, policy=家宽节点, tag=AI, enabled=true
+https://hub.kelee.one/rules/loon/AI.lsr, policy=AI, tag=AI, enabled=true
 
 # > 苹果服务
 https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/BM/Apple_APNs.list, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
