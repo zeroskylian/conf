@@ -81,6 +81,7 @@ policy_groups:
   # 手动策略组
   - select:
       name: 全部节点
+      hidden: true
       policies:
         - All
       flatten: true
@@ -259,7 +260,7 @@ policy_groups:
         - 台湾节点
         - 全部节点
         - DIRECT
-      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/GlobalMedia.png
   - select:
       name: 国内媒体
       policies:

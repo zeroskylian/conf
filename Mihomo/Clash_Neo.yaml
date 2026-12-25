@@ -232,6 +232,7 @@ proxy-groups:
       - Provider4
   - name: 全部节点
     type: select
+    hidden: true
     <<: *Select
     filter: *FilterAll
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
@@ -343,7 +344,7 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Bilibili.png
   - name: 国际媒体
     <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/YouTube.png
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/GlobalMedia.png
   - name: 国内媒体
     type: select
     proxies:
