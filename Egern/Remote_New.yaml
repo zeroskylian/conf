@@ -421,6 +421,16 @@ rules:
       match: https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_85af98d40e4931ac.list
       policy: 香港节点
       update_interval: 604800
+  - rule_set:
+      name: 通用直连
+      match: https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Direct.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: 通用代理
+      match: https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Proxy.list
+      policy: 香港节点
+      update_interval: 604800
 
   # AI
   - rule_set:
@@ -458,16 +468,6 @@ rules:
   - rule_set:
       name: Apple Push Notification Service
       match: https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_APNs_rules_2f388ff1dd8858d3.list
-      policy: DIRECT
-      update_interval: 604800
-  - rule_set:
-      name: Apple ID
-      match: https://hub.kelee.one/rules/loon/AppleAccount.lsr
-      policy: DIRECT
-      update_interval: 604800
-  - rule_set:
-      name: App Store
-      match: https://hub.kelee.one/rules/loon/AppStore.lsr
       policy: DIRECT
       update_interval: 604800
   - rule_set:

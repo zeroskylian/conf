@@ -617,6 +617,18 @@ rule-providers:
     <<: *RuleProviders
     path: ./rules/new/ChinaASN.list
     url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list
+  Meta:
+    <<: *RuleProviders
+    path: ./rules/new/Meta.list
+    url: https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list
+  ChinaMedia:
+    <<: *YamlRuleProviders
+    path: ./rules/new/ChinaMedia.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/ChinaMedia.yaml
+  GlobalMedia:
+    <<: *YamlRuleProviders
+    path: ./rules/new/GlobalMedia.yaml
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Mihomo/GlobalMedia.yaml
 
 # 分流规则（按顺序匹配）
 rules:
@@ -632,10 +644,13 @@ rules:
   - RULE-SET,KRList,韩国节点
   - RULE-SET,Github,国外网站
   - RULE-SET,GitLab,国外网站
+  - RULE-SET,Direct,DIRECT
+  - RULE-SET,Proxy,兜底分流
   - RULE-SET,OpenAI,AI
   - RULE-SET,Anthropic,AI
   - RULE-SET,Gemini,AI
   - RULE-SET,ThirdPartyAI,AI
+  - RULE-SET,Meta,AI
   - RULE-SET,AI,AI
   - RULE-SET,Apple_APNs,DIRECT
   - RULE-SET,Apple,苹果服务
@@ -675,8 +690,8 @@ rules:
   - RULE-SET,Imgur,美国节点
   - RULE-SET,BiliBili,DIRECT
   - RULE-SET,Cloudflare,香港节点
-  - RULE-SET,Direct,DIRECT
-  - RULE-SET,Proxy,兜底分流
+  - RULE-SET,ChinaMedia,DIRECT
+  - RULE-SET,GlobalMedia,国际媒体
   - RULE-SET,ChinaASN,DIRECT
   - GEOIP,CN,DIRECT
   - MATCH,兜底分流
