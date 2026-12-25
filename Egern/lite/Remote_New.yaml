@@ -429,6 +429,27 @@ rules:
       policy: 香港节点
       update_interval: 604800
 
+  - rule_set:
+      name: Spotify
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Spotify.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: Bahamut
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Bahamut.list
+      policy: 台湾节点
+      update_interval: 604800
+  - rule_set:
+      name: HBO
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/HBO.list
+      policy: 香港节点
+      update_interval: 604800
+  - rule_set:
+      name: PrimeVideo
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/PrimeVideo.list
+      policy: 香港节点
+      update_interval: 604800
+
   # 其他
   - rule_set:
       name: Pixiv

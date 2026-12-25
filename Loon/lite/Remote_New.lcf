@@ -129,6 +129,10 @@ https://magicrule.pages.dev/data/_shared/artifacts/Nintendo_rules_4260b65ffee631
 https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list, policy=香港节点, tag=Youtube, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list, policy=新加坡节点, tag=Netflix, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2b565301c4989fb0.list, policy=香港节点, tag=Disney, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Spotify_rules_f68f1309f01d1ad3.list, policy=香港节点, tag=Spotify, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Bahamut_rules_1067f2a62bd91722.list, policy=台湾节点, tag=Bahamut, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/HBO_rules_969e49342837689c.list, policy=香港节点, tag=HBO, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/PrimeVideo_rules_79865b76ba7e24aa.list, policy=香港节点, tag=PrimeVideo, enabled=true
 
 # > 其他
 https://magicrule.pages.dev/data/_shared/artifacts/Pixiv_rules_406723a1876977eb.list, policy=香港节点, tag=Pixiv, enabled=true

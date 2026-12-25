@@ -147,6 +147,10 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Nintendo.list, 
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/YouTube.list, policy=香港节点, tag=Youtube, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Netflix.list, policy=新加坡节点, tag=Netflix, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Disney.list, policy=香港节点, tag=Disney, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Spotify.list, policy=香港节点, tag=Spotify, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Bahamut.list, policy=台湾节点, tag=Bahamut, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/HBO.list, policy=香港节点, tag=HBO, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/PrimeVideo.list, policy=香港节点, tag=PrimeVideo, enabled=true
 
 # > 其他
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Pixiv.list, policy=香港节点, tag=Pixiv, enabled=true
