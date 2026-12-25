@@ -85,13 +85,13 @@ https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882
 https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_85af98d40e4931ac.list, policy=香港节点, tag=GitLab, enabled=true
 
 # > AI
-https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=家宽节点, tag=AI, enabled=true
+https://hub.kelee.one/rules/loon/AI.lsr, policy=家宽节点, tag=AI, enabled=true
 https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
 
 # > 苹果服务
 https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_APNs_rules_2f388ff1dd8858d3.list, policy=DIRECT, tag=Apple Push Notification Service, enabled=true
-https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr, policy=DIRECT, tag=Apple ID, enabled=true
-https://kelee.one/Tool/Loon/Lsr/AppStore.lsr, policy=DIRECT, tag=App Store, enabled=true
+https://hub.kelee.one/rules/loon/AppleAccount.lsr, policy=DIRECT, tag=Apple ID, enabled=true
+https://hub.kelee.one/rules/loon/AppStore.lsr, policy=DIRECT, tag=App Store, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list, policy=DIRECT, tag=Apple, enabled=true
 
 # > 微软服务
@@ -134,7 +134,7 @@ https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_rules_0b5a777a5d47
 https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list, policy=REJECT, tag=PornAds, enabled=false
 
 # > 中国大陆分流
-https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
+https://hub.kelee.one/rules/loon/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
 
@@ -143,7 +143,7 @@ https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGIO
 [Script]
 
 [Plugin]
-https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, pin=true, enabled=true
+https://hub.kelee.one/plugins/Node_detection_tool.lpx, pin=true, enabled=true
 https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin, policy=香港节点, tag=Sub-Store, pin=true, enabled=true
 https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin, policy=香港节点, pin=true, enabled=true
 https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, pin=true, enabled=true
@@ -157,45 +157,45 @@ https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.p
 https://rucu6.pages.dev/Plugins/zhihu.lpx, enabled=true
 https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/split/partF/FanQieNovel.lpx, enabled=true
 https://yfamilys.com/plugin/fanqienovel.plugin, enabled=true
-https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/DragonRead_remove_ads.lpx, enabled=true
 https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/plugin/split/partX/XWebAds.lpx, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Loon/Plugins/%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.plugin, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Weibo_intl_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Weibo_remove_ads.lpx, enabled=true
 https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/plugin/split/partW/WeiBo.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx, policy=DIRECT, enabled=true
+https://hub.kelee.one/plugins/Bilibili_remove_ads.lpx, policy=DIRECT, enabled=true
 
-https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, pin=true, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, pin=true, enabled=true
+https://hub.kelee.one/plugins/BlockAdvertisers.lpx, pin=true, enabled=true
+https://hub.kelee.one/plugins/Block_HTTPDNS.lpx, pin=true, enabled=true
+https://hub.kelee.one/plugins/Remove_ads_by_keli.lpx, pin=true, enabled=true
 
-https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/JD_Price.lpx, enabled=true
+https://hub.kelee.one/plugins/CoolApk_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/NeteaseCloudMusic_remove_ads.lpx, enabled=true
 
-https://kelee.one/Tool/Loon/Lpx/YoudaoTrans_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/YoudaoTrans_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Weixin_external_links_unlock.lpx, enabled=false
+https://hub.kelee.one/plugins/WexinMiniPrograms_Remove_ads.lpx, enabled=false
+https://hub.kelee.one/plugins/Weixin_Official_Accounts_remove_ads.lpx, enabled=false
+https://hub.kelee.one/plugins/PinDuoDuo_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Douyu_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/KuaiKanComic_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/BiliComic_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/QuarkBrowser_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/ShuQiCenterReader_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/XiaoHeiHe_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/MailMaster_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Reddit_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Taobao_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/JD_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/YouKu_Video_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/QiDian_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Amap_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/BaiduNetDisk_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/QQMusic_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/RedPaper_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Tieba_remove_ads.lpx, enabled=true
 
 
 https://raw.githubusercontent.com/fangkuia/XPTV/main/X/xptv.plugin, enabled=false
