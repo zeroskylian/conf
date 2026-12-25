@@ -103,6 +103,10 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitHub.list, po
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GitLab.list, policy=香港节点, tag=GitLab, enabled=true
 
 # > AI
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list, policy=家宽节点, tag=OpenAI, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list, policy=家宽节点, tag=Anthropic, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list, policy=家宽节点, tag=Gemini, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list, policy=家宽节点, tag=ThirdPartyAI, enabled=true
 https://hub.kelee.one/rules/loon/AI.lsr, policy=家宽节点, tag=AI, enabled=true
 https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
 
@@ -117,10 +121,12 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Microsoft.list,
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/OneDrive.list, policy=DIRECT, tag=OneDrive, enabled=true
 
 # > 谷歌服务
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Bing.list, policy=美国节点, tag=Bing, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Google.list, policy=美国节点, tag=Google, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Yandex.list, policy=美国节点, tag=Yandex.list, enabled=true
 
 # > 社交平台
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Threads.list, policy=美国节点, tag=Threads, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Telegram.list, policy=香港节点, tag=Telegram, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Discord.list, policy=香港节点, tag=Discord, enabled=true
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Twitter.list, policy=美国节点, tag=Twitter, enabled=true
@@ -151,6 +157,11 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Cloudflare.list
 
 # > 广告拦截
 https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list, policy=REJECT, tag=PornAds, enabled=false
+
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list, policy=DIRECT, tag=BiliBili, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaMedia.list, policy=DIRECT, tag=ChinaMedia, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GlobalMedia.list, policy=香港节点, tag=GlobalMedia, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list, policy=DIRECT, tag=ChinaASN, enabled=true
 
 # > 中国大陆分流
 https://hub.kelee.one/rules/loon/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true

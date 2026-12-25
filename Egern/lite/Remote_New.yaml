@@ -250,6 +250,26 @@ rules:
 
   # AI
   - rule_set:
+      name: OpenAI
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list
+      policy: 家宽节点
+      update_interval: 604800
+  - rule_set:
+      name: Anthropic
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list
+      policy: 家宽节点
+      update_interval: 604800
+  - rule_set:
+      name: Gemini
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list
+      policy: 家宽节点
+      update_interval: 604800
+  - rule_set:
+      name: ThirdPartyAI
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list
+      policy: 家宽节点
+      update_interval: 604800
+  - rule_set:
       name: AI
       match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
       policy: 家宽节点
@@ -296,6 +316,11 @@ rules:
 
   # 谷歌服务
   - rule_set:
+      name: Bing
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Bing.list
+      policy: 美国节点
+      update_interval: 604800
+  - rule_set:
       name: Google
       match: https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list
       policy: 美国节点
@@ -307,6 +332,11 @@ rules:
       update_interval: 604800
 
   # 社交平台
+  - rule_set:
+      name: Threads
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Threads.list
+      policy: 美国节点
+      update_interval: 604800
   - rule_set:
       name: Telegram
       match: https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_4acef626d1aec7ca.list
@@ -434,10 +464,31 @@ rules:
       update_interval: 604800
       disabled: true
 
+  - rule_set:
+      name: BiliBili
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: ChinaMedia
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaMedia.list
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: GlobalMedia
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GlobalMedia.list
+      policy: 香港节点
+      update_interval: 604800
+
   # 中国大陆分流
   - rule_set:
       name: 中国大陆域名
       match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/ChinaDomain.yaml
+      policy: DIRECT
+      update_interval: 604800
+  - rule_set:
+      name: ChinaASN
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list
       policy: DIRECT
       update_interval: 604800
   - geoip:

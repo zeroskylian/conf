@@ -557,6 +557,70 @@ rule-providers:
     <<: *RuleProviders
     path: ./rules/new/KR.list
     url: https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/KR.list
+  OpenAI:
+    <<: *RuleProviders
+    path: ./rules/new/OpenAI.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list
+  Anthropic:
+    <<: *RuleProviders
+    path: ./rules/new/Anthropic.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list
+  Gemini:
+    <<: *RuleProviders
+    path: ./rules/new/Gemini.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list
+  ThirdPartyAI:
+    <<: *RuleProviders
+    path: ./rules/new/ThirdPartyAI.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list
+  Apple_APNs:
+    <<: *RuleProviders
+    path: ./rules/new/Apple_APNs.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Apple_APNs.list
+  OneDrive:
+    <<: *RuleProviders
+    path: ./rules/new/OneDrive.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/OneDrive.list
+  Facebook:
+    <<: *RuleProviders
+    path: ./rules/new/Facebook.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Facebook.list
+  Instagram:
+    <<: *RuleProviders
+    path: ./rules/new/Instagram.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Instagram.list
+  Reddit:
+    <<: *RuleProviders
+    path: ./rules/new/Reddit.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Reddit.list
+  Threads:
+    <<: *RuleProviders
+    path: ./rules/new/Threads.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Threads.list
+  Sony:
+    <<: *RuleProviders
+    path: ./rules/new/Sony.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Sony.list
+  Nintendo:
+    <<: *RuleProviders
+    path: ./rules/new/Nintendo.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Nintendo.list
+  Imgur:
+    <<: *RuleProviders
+    path: ./rules/new/Imgur.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Imgur.list
+  BiliBili:
+    <<: *RuleProviders
+    path: ./rules/new/BiliBili.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list
+  Cloudflare:
+    <<: *RuleProviders
+    path: ./rules/new/Cloudflare.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Cloudflare.list
+  ChinaASN:
+    <<: *RuleProviders
+    path: ./rules/new/ChinaASN.list
+    url: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list
 
 # 分流规则（按顺序匹配）
 rules:
@@ -572,21 +636,33 @@ rules:
   - RULE-SET,KRList,韩国节点
   - RULE-SET,Github,国外网站
   - RULE-SET,GitLab,国外网站
+  - RULE-SET,OpenAI,AI
+  - RULE-SET,Anthropic,AI
+  - RULE-SET,Gemini,AI
+  - RULE-SET,ThirdPartyAI,AI
   - RULE-SET,AI,AI
+  - RULE-SET,Apple_APNs,DIRECT
   - RULE-SET,Apple,苹果服务
   - RULE-SET,AppleProxy,香港节点
   - RULE-SET,Bing,AI
+  - RULE-SET,OneDrive,DIRECT
   - RULE-SET,Microsoft,微软服务
   - RULE-SET,YouTube,谷歌服务
   - RULE-SET,Google,谷歌服务
   - RULE-SET,Yandex,谷歌服务
   - RULE-SET,Telegram,电报消息
   - RULE-SET,Discord,国外网站
+  - RULE-SET,Facebook,美国节点
+  - RULE-SET,Instagram,美国节点
+  - RULE-SET,Reddit,香港节点
+  - RULE-SET,Threads,美国节点
   - RULE-SET,Twitter,推特消息
   - RULE-SET,WeChat,DIRECT
   - RULE-SET,GameDownload,DIRECT
   - RULE-SET,SteamCN,DIRECT
   - RULE-SET,Epic,游戏平台
+  - RULE-SET,Sony,游戏平台
+  - RULE-SET,Nintendo,游戏平台
   - RULE-SET,Steam,游戏平台
   - RULE-SET,Emby,Emby
   - RULE-SET,Netflix,国际媒体
@@ -601,7 +677,11 @@ rules:
   - RULE-SET,Pikpak,国外网站
   - RULE-SET,Pixiv,Comic
 
+  - RULE-SET,Imgur,美国节点
+  - RULE-SET,BiliBili,DIRECT
+  - RULE-SET,Cloudflare,香港节点
   - RULE-SET,Direct,DIRECT
   - RULE-SET,Proxy,兜底分流
+  - RULE-SET,ChinaASN,DIRECT
   - GEOIP,CN,DIRECT
   - MATCH,兜底分流

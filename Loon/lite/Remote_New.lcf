@@ -85,6 +85,10 @@ https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882
 https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_85af98d40e4931ac.list, policy=香港节点, tag=GitLab, enabled=true
 
 # > AI
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list, policy=家宽节点, tag=OpenAI, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list, policy=家宽节点, tag=Anthropic, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list, policy=家宽节点, tag=Gemini, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list, policy=家宽节点, tag=ThirdPartyAI, enabled=true
 https://hub.kelee.one/rules/loon/AI.lsr, policy=家宽节点, tag=AI, enabled=true
 https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list, policy=美国节点, tag=Meta.list, enabled=true
 
@@ -99,10 +103,12 @@ https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dab
 https://magicrule.pages.dev/data/_shared/artifacts/OneDrive_rules_7e1fb1b67251f234.list, policy=DIRECT, tag=OneDrive, enabled=true
 
 # > 谷歌服务
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Bing.list, policy=美国节点, tag=Bing, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list, policy=美国节点, tag=Google, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Yandex_rules_196e74794dbd8979.list, policy=美国节点, tag=Yandex.list, enabled=true
 
 # > 社交平台
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Threads.list, policy=美国节点, tag=Threads, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_4acef626d1aec7ca.list, policy=香港节点, tag=Telegram, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Discord_rules_cab38c2c0b331080.list, policy=香港节点, tag=Discord, enabled=true
 https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list, policy=美国节点, tag=Twitter, enabled=true
@@ -133,6 +139,11 @@ https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_rules_0b5a777a5d47
 
 # > 广告拦截
 https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list, policy=REJECT, tag=PornAds, enabled=false
+
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/BiliBili.list, policy=DIRECT, tag=BiliBili, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaMedia.list, policy=DIRECT, tag=ChinaMedia, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GlobalMedia.list, policy=香港节点, tag=GlobalMedia, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list, policy=DIRECT, tag=ChinaASN, enabled=true
 
 # > 中国大陆分流
 https://hub.kelee.one/rules/loon/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
