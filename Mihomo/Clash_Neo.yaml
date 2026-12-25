@@ -433,10 +433,6 @@ rule-providers:
     <<: *RuleProviders
     path: ./rules/new/Apple.list
     url: https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Apple.list
-  AppleProxy:
-    <<: *RuleProviders
-    path: ./rules/new/AppleProxy.list
-    url: https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/AppleServers.list
   YouTube:
     <<: *RuleProviders
     path: ./rules/new/YouTube.list
@@ -643,7 +639,6 @@ rules:
   - RULE-SET,AI,AI
   - RULE-SET,Apple_APNs,DIRECT
   - RULE-SET,Apple,苹果服务
-  - RULE-SET,AppleProxy,香港节点
   - RULE-SET,Bing,AI
   - RULE-SET,OneDrive,DIRECT
   - RULE-SET,Microsoft,微软服务

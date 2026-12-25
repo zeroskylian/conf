@@ -271,7 +271,7 @@ rules:
       update_interval: 604800
   - rule_set:
       name: AI
-      match: https://kelee.one/Tool/Loon/Lsr/AI.lsr
+      match: https://hub.kelee.one/rules/loon/AI.lsr
       policy: 家宽节点
       update_interval: 604800
   - rule_set:
@@ -283,17 +283,17 @@ rules:
   # 苹果服务
   - rule_set:
       name: Apple Push Notification Service
-      match: https://kelee.one/Tool/Loon/Lsr/ApplePushNotificationService.lsr
+      match: https://raw.githubusercontent.com/zeroskylian/conf/refs/heads/main/Rules/BM/Apple_APNs.list
       policy: DIRECT
       update_interval: 604800
   - rule_set:
       name: Apple ID
-      match: https://kelee.one/Tool/Loon/Lsr/AppleAccount.lsr
+      match: https://hub.kelee.one/rules/loon/AppleAccount.lsr
       policy: DIRECT
       update_interval: 604800
   - rule_set:
       name: App Store
-      match: https://kelee.one/Tool/Loon/Lsr/AppStore.lsr
+      match: https://hub.kelee.one/rules/loon/AppStore.lsr
       policy: DIRECT
       update_interval: 604800
   - rule_set:
@@ -503,11 +503,6 @@ rules:
 
   # 中国大陆分流
   - rule_set:
-      name: 中国大陆域名
-      match: https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/ChinaDomain.yaml
-      policy: DIRECT
-      update_interval: 604800
-  - rule_set:
       name: ChinaASN
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaASN.list
       policy: DIRECT
@@ -536,99 +531,80 @@ modules:
     update_interval: 604800
   - url: https://yfamilys.com/plugin/fanqienovel.plugin
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/DragonRead_remove_ads.lpx
     update_interval: 604800
   - url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module
     update_interval: 604800
   - url: https://raw.githubusercontent.com/zeroskylian/conf/main/Loon/Plugins/%E5%BE%AE%E5%8D%9A%E5%9B%BD%E9%99%85%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.plugin
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Weibo_intl_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Weibo_remove_ads.lpx
     update_interval: 604800
   - url: https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/plugin/split/partW/WeiBo.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Bilibili_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx
+  - url: https://hub.kelee.one/plugins/BlockAdvertisers.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx
+  - url: https://hub.kelee.one/plugins/Block_HTTPDNS.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx
+  - url: https://hub.kelee.one/plugins/Remove_ads_by_keli.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx
+  - url: https://hub.kelee.one/plugins/JD_Price.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/CoolApk_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/NeteaseCloudMusic_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/YoudaoTrans_remove_ads.lpx
+    update_interval: 604800
+  - url: https://hub.kelee.one/plugins/Weixin_external_links_unlock.lpx
     enabled: false
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/WexinMiniPrograms_Remove_ads.lpx
     enabled: false
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/YoudaoTrans_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx
+  - url: https://hub.kelee.one/plugins/Weixin_Official_Accounts_remove_ads.lpx
     enabled: false
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx
-    enabled: false
+  - url: https://hub.kelee.one/plugins/PinDuoDuo_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx
-    enabled: false
+  - url: https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Douyu_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/KuaiKanComic_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/BiliComic_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/ColorfulClouds_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/QuarkBrowser_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/ShuQiCenterReader_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/XiaoHeiHe_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/MailMaster_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Reddit_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Taobao_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/JD_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/YouKu_Video_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/QiDian_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Amap_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/BaiduNetDisk_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/QQMusic_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/RedPaper_remove_ads.lpx
     update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx
-    enabled: false
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx
-    update_interval: 604800
-  - url: https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx
+  - url: https://hub.kelee.one/plugins/Tieba_remove_ads.lpx
     update_interval: 604800
 
   - url: https://raw.githubusercontent.com/fangkuia/XPTV/main/X/xptv.plugin
