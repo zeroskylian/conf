@@ -80,6 +80,13 @@ policy_groups:
 
   # 手动策略组
   - select:
+      name: 全部节点
+      policies:
+        - All
+      flatten: true
+      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
+  - select:
       name: 香港节点
       policies:
         - 香港时延优选
@@ -129,13 +136,6 @@ policy_groups:
       filter: "(?i)^(?=.*(家宽|home|宽带|broadband))"
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
   - select:
-      name: 全部节点
-      policies:
-        - All
-      flatten: true
-      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
-      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
-  - select:
       name: 其他地区
       policies:
         - All
@@ -153,6 +153,126 @@ policy_groups:
         - 韩国节点
         - 台湾节点
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/OpenAI.png
+  - select:
+      name: Comic
+      policies:
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Comic.png
+  - select:
+      name: 兜底分流
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
+  - select:
+      name: Telegram
+      policies:
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Telegram.png
+  - select:
+      name: Twitter
+      policies:
+        - 美国节点
+        - 香港节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Twitter.png
+  - select:
+      name: Spotify
+      policies:
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Spotify.png
+  - select:
+      name: 国际媒体
+      policies:
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
+  - select:
+      name: 国内媒体
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
+  - select:
+      name: 谷歌服务
+      policies:
+        - 美国节点
+        - 香港节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+        - DIRECT
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/GoogleSearch.png
+  - select:
+      name: 微软服务
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Microsoft.png
+  - select:
+      name: 苹果服务
+      policies:
+        - DIRECT
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+        - 全部节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Apple.png
   - select:
       name: 游戏节点
       policies:
@@ -178,17 +298,11 @@ policy_groups:
         - 全部节点
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
   - select:
-      name: 兜底分流
+      name: 广告拦截
       policies:
+        - REJECT
         - DIRECT
-        - 香港节点
-        - 美国节点
-        - 日本节点
-        - 新加坡节点
-        - 韩国节点
-        - 台湾节点
-        - 全部节点
-      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Reject.png
 
   # 地区手动选点
   - select:
@@ -380,7 +494,7 @@ rules:
   - rule_set:
       name: 手动拒绝
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Reject.list
-      policy: REJECT
+      policy: 广告拦截
       update_interval: 604800
   - rule_set:
       name: 直连
@@ -390,7 +504,7 @@ rules:
   - rule_set:
       name: Comics
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/Comics.list
-      policy: 香港节点
+      policy: Comic
       update_interval: 604800
   - rule_set:
       name: 日本列表
@@ -469,46 +583,46 @@ rules:
   - rule_set:
       name: Apple Push Notification Service
       match: https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_APNs_rules_2f388ff1dd8858d3.list
-      policy: DIRECT
+      policy: 苹果服务
       update_interval: 604800
   - rule_set:
       name: Apple
       match: https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list
-      policy: DIRECT
+      policy: 苹果服务
       update_interval: 604800
 
   # 微软服务
   - rule_set:
       name: Microsoft
       match: https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list
-      policy: DIRECT
+      policy: 微软服务
       update_interval: 604800
   - rule_set:
       name: OneDrive
       match: https://rule2-ze9.pages.dev/data/_shared/artifacts/OneDrive_rules_8e8d602d6b5dda4e.yaml
-      policy: DIRECT
+      policy: 微软服务
       update_interval: 604800
 
   # 谷歌服务
   - rule_set:
       name: Bing
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Bing.list
-      policy: 美国节点
+      policy: 谷歌服务
       update_interval: 604800
   - rule_set:
       name: Youtube
       match: https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list
-      policy: 香港节点
+      policy: 国际媒体
       update_interval: 604800
   - rule_set:
       name: Google
       match: https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list
-      policy: 美国节点
+      policy: 谷歌服务
       update_interval: 604800
   - rule_set:
       name: Yandex.list
       match: https://magicrule.pages.dev/data/_shared/artifacts/Yandex_rules_196e74794dbd8979.list
-      policy: 美国节点
+      policy: 谷歌服务
       update_interval: 604800
 
   # 社交平台
@@ -520,7 +634,7 @@ rules:
   - rule_set:
       name: Telegram
       match: https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_4acef626d1aec7ca.list
-      policy: 香港节点
+      policy: Telegram
       update_interval: 604800
   - rule_set:
       name: Discord
@@ -530,7 +644,7 @@ rules:
   - rule_set:
       name: Twitter
       match: https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list
-      policy: 美国节点
+      policy: Twitter
       update_interval: 604800
   - rule_set:
       name: Facebook
@@ -596,40 +710,40 @@ rules:
   - rule_set:
       name: Netflix
       match: https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list
-      policy: 新加坡节点
+      policy: 国际媒体
       update_interval: 604800
   - rule_set:
       name: Disney
       match: https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2b565301c4989fb0.list
-      policy: 香港节点
+      policy: 国际媒体
       update_interval: 604800
 
   - rule_set:
       name: Spotify
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Spotify.list
-      policy: 香港节点
+      policy: Spotify
       update_interval: 604800
   - rule_set:
       name: Bahamut
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Bahamut.list
-      policy: 台湾节点
+      policy: 国际媒体
       update_interval: 604800
   - rule_set:
       name: HBO
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/HBO.list
-      policy: 香港节点
+      policy: 国际媒体
       update_interval: 604800
   - rule_set:
       name: PrimeVideo
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/PrimeVideo.list
-      policy: 香港节点
+      policy: 国际媒体
       update_interval: 604800
 
   # 其他
   - rule_set:
       name: Pixiv
       match: https://magicrule.pages.dev/data/_shared/artifacts/Pixiv_rules_406723a1876977eb.list
-      policy: 香港节点
+      policy: Comic
       update_interval: 604800
   - rule_set:
       name: PikPak.list
@@ -656,7 +770,7 @@ rules:
   - rule_set:
       name: PornAds
       match: https://gitlab.com/zeroskylian/loon_rucu6/-/raw/main/Rules/PornAds.list
-      policy: REJECT
+      policy: 广告拦截
       update_interval: 604800
       disabled: true
 
@@ -668,12 +782,12 @@ rules:
   - rule_set:
       name: ChinaMedia
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/ChinaMedia.list
-      policy: DIRECT
+      policy: 国内媒体
       update_interval: 604800
   - rule_set:
       name: GlobalMedia
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/GlobalMedia.list
-      policy: 香港节点
+      policy: 国际媒体
       update_interval: 604800
 
   # 中国大陆分流

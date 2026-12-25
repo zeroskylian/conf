@@ -104,8 +104,6 @@ dns:
     # 不因返回国外 IP 而触发回退。
     geoip: false
     ipcidr: []
-  nameserver-policy:
-    "rule-set:AD": rcode://success
 
 # 订阅通用参数
 NodeParam: &NodeParam
@@ -216,54 +214,27 @@ YamlRuleProviders: &YamlRuleProviders
 
 # 策略组
 proxy-groups:
-  - name: 香港时延优选
-    <<: *UrlTest
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/HongKong.png
-    filter: *FilterHK
-  - name: 美国时延优选
-    <<: *UrlTest
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/UnitedStates.png
-    filter: *FilterUS
-  - name: 日本时延优选
-    <<: *UrlTest
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Japan.png
-    filter: *FilterJP
-  - name: 新加坡时延优选
-    <<: *UrlTest
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Singapore.png
-    filter: *FilterSG
-  - name: 韩国时延优选
-    <<: *UrlTest
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Korea.png
-    filter: *FilterKR
-  - name: 台湾时延优选
-    <<: *UrlTest
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Taiwan.png
-    filter: *FilterTW
-  - name: 香港故障转移
-    <<: *FallBack
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/HongKong.png
-    filter: *FilterHK
-  - name: 美国故障转移
-    <<: *FallBack
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/UnitedStates.png
-    filter: *FilterUS
-  - name: 日本故障转移
-    <<: *FallBack
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Japan.png
-    filter: *FilterJP
-  - name: 新加坡故障转移
-    <<: *FallBack
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Singapore.png
-    filter: *FilterSG
-  - name: 韩国故障转移
-    <<: *FallBack
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Korea.png
-    filter: *FilterKR
-  - name: 台湾故障转移
-    <<: *FallBack
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
-    filter: *FilterTW
+  - name: Provider1
+    type: select
+    use:
+      - Provider1
+  - name: Provider2
+    type: select
+    use:
+      - Provider2
+  - name: Provider3
+    type: select
+    use:
+      - Provider3
+  - name: Provider4
+    type: select
+    use:
+      - Provider4
+  - name: 全部节点
+    type: select
+    <<: *Select
+    filter: *FilterAll
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
   - name: 香港节点
     type: select
     proxies:
@@ -312,15 +283,17 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
     use: *AllProvider
     filter: *FilterTW
-  - name: 全部节点
-    type: select
+  - name: 家宽
     <<: *Select
-    filter: *FilterAll
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
+    filter: *FilterHome
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
   - name: 其他地区
     <<: *Select
     filter: *FilterOther
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
+  - name: 国外网站
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
   - name: 手动切换
     type: select
     include-all: true
@@ -337,66 +310,109 @@ proxy-groups:
       - 家宽
       - DIRECT
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Safari.png
-  - name: 家宽
-    <<: *Select
-    filter: *FilterHome
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
-  - name: 国外网站
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
-  - name: 国际媒体
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/YouTube.png
-  - name: 苹果服务
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Apple.png
-  - name: 微软服务
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Microsoft.png
-  - name: 谷歌服务
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/GoogleSearch.png
-  - name: 电报消息
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Telegram.png
-  - name: 推特消息
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Twitter.png
   - name: AI
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/OpenAI.png
-  - name: 游戏平台
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
-  - name: Emby
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
-  - name: Spotify
-    hidden: true
-    <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Spotify.png
   - name: Comic
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Clubhouse.png
   - name: 兜底分流
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
-  - name: Provider1
+  - name: 电报消息
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Telegram.png
+  - name: 推特消息
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Twitter.png
+  - name: Spotify
+    hidden: true
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Spotify.png
+  - name: 国际媒体
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/YouTube.png
+  - name: 国内媒体
     type: select
-    use:
-      - Provider1
-  - name: Provider2
+    proxies:
+      - DIRECT
+      - 香港节点
+      - 美国节点
+      - 日本节点
+      - 新加坡节点
+      - 韩国节点
+      - 台湾节点
+      - 全部节点
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
+  - name: 谷歌服务
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/GoogleSearch.png
+  - name: 微软服务
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Microsoft.png
+  - name: 苹果服务
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Apple.png
+  - name: 游戏平台
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Game.png
+  - name: Emby
+    <<: *AllGroup
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
+  - name: 广告拦截
     type: select
-    use:
-      - Provider2
-  - name: Provider3
-    type: select
-    use:
-      - Provider3
-  - name: Provider4
-    type: select
-    use:
-      - Provider4
+    proxies:
+      - REJECT
+      - DIRECT
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Reject.png
+  - name: 香港时延优选
+    <<: *UrlTest
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/HongKong.png
+    filter: *FilterHK
+  - name: 美国时延优选
+    <<: *UrlTest
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/UnitedStates.png
+    filter: *FilterUS
+  - name: 日本时延优选
+    <<: *UrlTest
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Japan.png
+    filter: *FilterJP
+  - name: 新加坡时延优选
+    <<: *UrlTest
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Singapore.png
+    filter: *FilterSG
+  - name: 韩国时延优选
+    <<: *UrlTest
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Korea.png
+    filter: *FilterKR
+  - name: 台湾时延优选
+    <<: *UrlTest
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/red/Taiwan.png
+    filter: *FilterTW
+  - name: 香港故障转移
+    <<: *FallBack
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/HongKong.png
+    filter: *FilterHK
+  - name: 美国故障转移
+    <<: *FallBack
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/UnitedStates.png
+    filter: *FilterUS
+  - name: 日本故障转移
+    <<: *FallBack
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Japan.png
+    filter: *FilterJP
+  - name: 新加坡故障转移
+    <<: *FallBack
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Singapore.png
+    filter: *FilterSG
+  - name: 韩国故障转移
+    <<: *FallBack
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Korea.png
+    filter: *FilterKR
+  - name: 台湾故障转移
+    <<: *FallBack
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
+    filter: *FilterTW
 
 # 规则订阅
 # MagicRule 地址以站点 manifest 的 classical 产物为准，勿直接删除文件名中的哈希。
@@ -634,9 +650,10 @@ rule-providers:
 rules:
   - RULE-SET,LAN,DIRECT
   - DOMAIN-SUFFIX,selectgroup.click,DIRECT
-  - RULE-SET,RejectManual,REJECT
+  - RULE-SET,RejectManual,广告拦截
   # 手动直连优先于通用分流规则
   - RULE-SET,DirectManual,DIRECT
+  - RULE-SET,AD,广告拦截
   - RULE-SET,Comics,Comic
   - RULE-SET,JPList,日本节点
   - RULE-SET,USList,美国节点
@@ -657,7 +674,7 @@ rules:
   - RULE-SET,Bing,AI
   - RULE-SET,OneDrive,DIRECT
   - RULE-SET,Microsoft,微软服务
-  - RULE-SET,YouTube,谷歌服务
+  - RULE-SET,YouTube,国际媒体
   - RULE-SET,Google,谷歌服务
   - RULE-SET,Yandex,谷歌服务
   - RULE-SET,Telegram,电报消息
@@ -690,7 +707,7 @@ rules:
   - RULE-SET,Imgur,美国节点
   - RULE-SET,BiliBili,DIRECT
   - RULE-SET,Cloudflare,香港节点
-  - RULE-SET,ChinaMedia,DIRECT
+  - RULE-SET,ChinaMedia,国内媒体
   - RULE-SET,GlobalMedia,国际媒体
   - RULE-SET,ChinaASN,DIRECT
   - GEOIP,CN,DIRECT
