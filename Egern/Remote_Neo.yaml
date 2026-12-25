@@ -462,6 +462,11 @@ rules:
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Microsoft.list
       policy: DIRECT
       update_interval: 604800
+  - rule_set:
+      name: OneDrive
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/Egern/OneDrive.yaml
+      policy: DIRECT
+      update_interval: 604800
 
   # 谷歌服务
   - rule_set:

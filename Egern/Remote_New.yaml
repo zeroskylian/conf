@@ -462,6 +462,11 @@ rules:
       match: https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list
       policy: DIRECT
       update_interval: 604800
+  - rule_set:
+      name: OneDrive
+      match: https://rule2-ze9.pages.dev/data/_shared/artifacts/OneDrive_rules_8e8d602d6b5dda4e.yaml
+      policy: DIRECT
+      update_interval: 604800
 
   # 谷歌服务
   - rule_set:

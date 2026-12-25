@@ -96,6 +96,7 @@ https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.
 
 # > 微软服务
 https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list, policy=DIRECT, tag=Microsoft, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/OneDrive_rules_7e1fb1b67251f234.list, policy=DIRECT, tag=OneDrive, enabled=true
 
 # > 谷歌服务
 https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list, policy=美国节点, tag=Google, enabled=true

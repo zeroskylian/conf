@@ -114,6 +114,7 @@ https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Apple.list, pol
 
 # > 微软服务
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Microsoft.list, policy=DIRECT, tag=Microsoft, enabled=true
+https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/MagicRule/OneDrive.list, policy=DIRECT, tag=OneDrive, enabled=true
 
 # > 谷歌服务
 https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Google.list, policy=美国节点, tag=Google, enabled=true
