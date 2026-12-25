@@ -581,8 +581,8 @@ rules:
   - RULE-SET,SteamCN,DIRECT
   - RULE-SET,Epic,游戏平台
   - RULE-SET,Sony,游戏平台
-  - RULE-SET,Nintendo,游戏平台
   - RULE-SET,Steam,游戏平台
+  - RULE-SET,Nintendo,游戏平台
   - RULE-SET,Emby,Emby
   - RULE-SET,Netflix,国际媒体
   - RULE-SET,Disney,国际媒体

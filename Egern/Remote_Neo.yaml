@@ -143,6 +143,17 @@ policy_groups:
       filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG))(?!(?:(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))).*$).+$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
   - select:
+      name: AI
+      policies:
+        - 家宽节点
+        - 香港节点
+        - 美国节点
+        - 日本节点
+        - 新加坡节点
+        - 韩国节点
+        - 台湾节点
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/OpenAI.png
+  - select:
       name: 游戏节点
       policies:
         - DIRECT
@@ -158,7 +169,6 @@ policy_groups:
       name: EMBY
       policies:
         - DIRECT
-        - EMBY节点
         - 香港节点
         - 美国节点
         - 日本节点
@@ -354,15 +364,6 @@ policy_groups:
       timeout: 5
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/blue/Taiwan.png
 
-  # Emby 手动选点
-  - select:
-      name: EMBY节点
-      policies:
-        - All
-      flatten: true
-      filter: "(?i)^(?=.*(emby))"
-      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Emby.png
-
 rules:
   - protocol:
       match: stun
@@ -436,32 +437,32 @@ rules:
   - rule_set:
       name: OpenAI
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/OpenAI.list
-      policy: 家宽节点
+      policy: AI
       update_interval: 604800
   - rule_set:
       name: Anthropic
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Anthropic.list
-      policy: 家宽节点
+      policy: AI
       update_interval: 604800
   - rule_set:
       name: Gemini
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Gemini.list
-      policy: 家宽节点
+      policy: AI
       update_interval: 604800
   - rule_set:
       name: ThirdPartyAI
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/ThirdPartyAI.list
-      policy: 家宽节点
-      update_interval: 604800
-  - rule_set:
-      name: AI
-      match: https://hub.kelee.one/rules/loon/AI.lsr
-      policy: 家宽节点
+      policy: AI
       update_interval: 604800
   - rule_set:
       name: Meta.list
       match: https://raw.githubusercontent.com/logicrw/RuleGo/refs/heads/patch-1/Surge/Ruleset/Extra/GenAI/Meta.list
       policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: AI
+      match: https://hub.kelee.one/rules/loon/AI.lsr
+      policy: AI
       update_interval: 604800
 
   # 苹果服务
@@ -493,6 +494,11 @@ rules:
       name: Bing
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Bing.list
       policy: 美国节点
+      update_interval: 604800
+  - rule_set:
+      name: Youtube
+      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/YouTube.list
+      policy: 香港节点
       update_interval: 604800
   - rule_set:
       name: Google
@@ -587,11 +593,6 @@ rules:
       update_interval: 604800
 
   # 流媒体
-  - rule_set:
-      name: Youtube
-      match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/YouTube.list
-      policy: 香港节点
-      update_interval: 604800
   - rule_set:
       name: Netflix
       match: https://raw.githubusercontent.com/zeroskylian/conf/main/Rules/BM/Netflix.list
