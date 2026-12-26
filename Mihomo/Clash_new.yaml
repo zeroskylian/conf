@@ -161,7 +161,6 @@ AllGroup: &AllGroup
     - 新加坡节点
     - 韩国节点
     - 台湾节点
-    - 全部节点
     - 家宽节点
     - DIRECT
 
@@ -214,28 +213,6 @@ YamlRuleProviders: &YamlRuleProviders
 
 # 策略组
 proxy-groups:
-  - name: Provider1
-    type: select
-    use:
-      - Provider1
-  - name: Provider2
-    type: select
-    use:
-      - Provider2
-  - name: Provider3
-    type: select
-    use:
-      - Provider3
-  - name: Provider4
-    type: select
-    use:
-      - Provider4
-  - name: 全部节点
-    type: select
-    hidden: true
-    <<: *Select
-    filter: *FilterAll
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
   - name: 香港节点
     type: select
     proxies:
@@ -306,17 +283,16 @@ proxy-groups:
       - 新加坡节点
       - 韩国节点
       - 台湾节点
-      - 全部节点
       - 其他地区
       - 家宽节点
       - DIRECT
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Safari.png
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
   - name: AI
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/OpenAI.png
   - name: Comic
     <<: *AllGroup
-    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Clubhouse.png
+    icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Comic.png
   - name: 兜底分流
     <<: *AllGroup
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Final.png
@@ -340,7 +316,6 @@ proxy-groups:
       - 新加坡节点
       - 韩国节点
       - 台湾节点
-      - 全部节点
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Bilibili.png
   - name: 国际媒体
     <<: *AllGroup
@@ -355,7 +330,6 @@ proxy-groups:
       - 新加坡节点
       - 韩国节点
       - 台湾节点
-      - 全部节点
     icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Streaming.png
   - name: 谷歌服务
     <<: *AllGroup
@@ -450,10 +424,6 @@ rule-providers:
     <<: *RuleProviders
     path: "./rules/new/Direct.list"
     url: https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Direct.list
-  Proxy:
-    <<: *RuleProviders
-    path: "./rules/new/Proxy.list"
-    url: https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Proxy.list
   AD:
     <<: *RuleProviders
     path: ./rules/new/AD.list
@@ -675,7 +645,6 @@ rules:
   - RULE-SET,Github,节点选择
   - RULE-SET,GitLab,节点选择
   - RULE-SET,Direct,DIRECT
-  - RULE-SET,Proxy,节点选择
   - RULE-SET,OpenAI,AI
   - RULE-SET,Anthropic,AI
   - RULE-SET,Gemini,AI

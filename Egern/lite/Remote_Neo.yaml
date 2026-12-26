@@ -39,14 +39,16 @@ dns:
 
 policy_groups:
   - select:
-      name: All
+      name: 全部节点
+      hidden: true
       policies:
         - A
         - B
         - C
         - D
       flatten: true
-      hidden: true
+      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
 
   # 将 A、B、C、D 对应的 urls: [] 改为订阅 URL 列表，每行一个 Egern 兼容订阅。
   - external:
@@ -80,66 +82,58 @@ policy_groups:
 
   # 手动策略组
   - select:
-      name: 全部节点
-      hidden: true
-      policies:
-        - All
-      flatten: true
-      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
-      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
-  - select:
       name: 香港节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/HongKong.png
   - select:
       name: 美国节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/UnitedStates.png
   - select:
       name: 日本节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Japan.png
   - select:
       name: 新加坡节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Singapore.png
   - select:
       name: 韩国节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Korea.png
   - select:
       name: 台湾节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b))).*$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/area/square/Taiwan.png
   - select:
       name: 家宽节点
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: "(?i)^(?=.*(家宽|home|宽带|broadband))"
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Area.png
   - select:
       name: 其他地区
       policies:
-        - All
+        - 全部节点
       flatten: true
       filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG))(?!(?:(?=.*(🇭🇰|香港|(\b(Hong[ -]?Kong|HK|Hong)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(United States|US|USA|States|American)(\d+)?\b)))(?!.*(回国|emby|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇸🇬|新加坡|[狮獅]|(\b(SG|Singapore)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇰🇷|韩|韓|首[尔爾]|서울|(\b(KR|Korea|Seoul)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))|(?=.*(🇹🇼|[台臺][湾灣]|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*(回国|校园|游戏|🎮|(\b(GAME)\b)))).*$).+$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Speedtest.png
@@ -157,14 +151,13 @@ policy_groups:
         - 其他地区
         - 家宽节点
         - DIRECT
-      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Airport.png
+      icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Global.png
   - select:
       name: 手动选择
       policies:
         - DIRECT
-        - All
+        - 全部节点
       flatten: true
-      filter: '(?i)^(?!.*(?:群|公告|建议|官网|使用|邀请|返利|循环|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|卡顿|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|提示|特别|访问|支持|教程|关注|更新|作者|加入|弃用|Traffic:|(?:^|[^a-z0-9])(?:USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author)\d*(?![a-z0-9])|\d{4}-\d{2}-\d{2}|\dG)).+$'
       icon: https://raw.githubusercontent.com/zeroskylian/conf/main/Icon/app/Proxy.png
   - select:
       name: AI
@@ -402,11 +395,6 @@ rules:
       name: 通用直连
       match: https://raw.githubusercontent.com/Repcz/Tool/X/mihomo/Rules/Direct.list
       policy: DIRECT
-      update_interval: 604800
-  - rule_set:
-      name: 通用代理
-      match: https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Proxy.list
-      policy: 节点选择
       update_interval: 604800
 
   # AI
